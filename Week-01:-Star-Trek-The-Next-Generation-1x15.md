@@ -1,33 +1,3 @@
-# THE VELDT, by RAY BRADBURY
-
-### What is the Nursery? Why do you think it is called that?
-
-(write 100+ words here)
-
-
-### Briefly summarize what happens in the story.
-
-(write 100+ words here)
-
-
-### How do the children program the Nursery?
-
-(write 100+ words here)
-
-
-### What do you think is the "moral" of the story?
-
-(write 100+ words here)
-
-
-### In the 1950s, people were starting to watch TELEVISION. How is the Nursery similar to television, and how is it different from television?
-
-(write 100+ words here)
-
-
-***
-***
-
 # STAR TREK: THE NEXT GENERATION, EPISODE 1x15
 
 ### What is the holodeck? Why do you think it is called that?
