@@ -15,12 +15,7 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - SERIOUSLY, CHECK THOSE BOXES WHEN YOU INSTALL IT
 
 ### HOW TO SUBMIT: READING RESPONSES
-
-Instead of writing individual reading journals or papers, we will be collaborating as a class on Wikipedia-style articles on readings. Each student must add / modify at least one (1) paragraph of text (100+ words) to the wiki page for that week. The sections for each article are:
-
-* SUMMARY (what the reading is about, or what happens in the story)
-* ANALYSIS (what this means, what your opinion is)
-* RECEPTION (what other people say about this reading, related links or other readings)
+- click on the reading for the week in the Wiki sidebar to the right
 
 ***
 # ADD YOUR EDITS BELOW HERE ==============
