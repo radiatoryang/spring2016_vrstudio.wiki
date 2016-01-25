@@ -1,5 +1,6 @@
-# DO NOT EDIT THIS SECTION
-# DO NOT EDIT OR DELETE YOUR CLASSMATES' ADDITIONS
+#### This is a course respository for the NYU Game Center class "VR Studio", Spring 2016
+#### DO NOT EDIT THIS SECTION
+#### DO NOT EDIT OR DELETE YOUR CLASSMATES' ADDITIONS
 
 JOIN THE CLASS SLACK: https://spring2016-nyuvr.slack.com
 - use your first name as your username
