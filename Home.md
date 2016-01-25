@@ -18,5 +18,12 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - click on the reading for the week in the Wiki sidebar to the right
 
 ***
-# ADD YOUR EDITS BELOW HERE ==============
+### ADD YOUR EDITS BELOW HERE ==============
 ***
+
+# WEEK 01
+- bring your laptop from now on, especially on wednesday
+- install Oculus runtime 0.8 (Windows) or 0.5 (OSX) https://developer.oculus.com/downloads/ (OSX users: it is highly recommended to install Windows and use that for Oculus development; talk to Kevin Spain for a Windows 7 installation USB)
+- check out a DK2 from Game Center, and try to run the test scene in the Oculus Configuration Utility
+- install, download, and activate Unity v5.3.1p4 http://unity3d.com/unity/qa/patch-releases
+- watch + respond, Star Trek The Next Generation episode 1x15 “11001001” (free on Hulu: http://www.hulu.com/watch/441981)
