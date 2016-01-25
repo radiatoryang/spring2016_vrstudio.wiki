@@ -21,7 +21,8 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
-# WEEK 01
+# WEEK 01 homework / lab, due FEBRUARY 1st (next Monday)
+- sign-up on the class Slack (link above)
 - bring your laptop from now on, especially on wednesday
 - install Oculus runtime 0.8 (Windows) or 0.5 (OSX) https://developer.oculus.com/downloads/ (OSX users: it is highly recommended to install Windows and use that for Oculus development; talk to Kevin Spain for a Windows 7 installation USB)
 - check out a DK2 from Game Center, and try to run the test scene in the Oculus Configuration Utility
