@@ -1,6 +1,11 @@
 # STAR TREK: THE NEXT GENERATION, EPISODE 1x15
 
-### What is the holodeck? Why do you think it is called that?
+### What is the holodeck?
+
+(write 100+ words here)
+
+
+### Why do you think the holodeck is called the "holodeck"?
 
 (write 100+ words here)
 
@@ -35,7 +40,12 @@
 (write 100+ words here)
 
 
-### What's special about the Bynar aliens? How does that relate to the holodeck?
+### What's special about the Bynar aliens? How does that relate to technology?
+
+(write 100+ words here)
+
+
+### Do you think Bynar aliens would enjoy the holodeck? Why or why not?
 
 (write 100+ words here)
 
@@ -43,6 +53,8 @@
 ### Google for other pages / materials relating to the Star Trek holodeck, and link to the URL and briefly summarize it. This can be other episodes or movies about the holodeck, or interesting articles or essays about the holodeck.
 
 (write 100+ words here)
+
+(another person: write 100+ words here)
 
 (another person: write 100+ words here)
 
