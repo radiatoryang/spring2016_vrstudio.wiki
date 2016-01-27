@@ -2,7 +2,9 @@
 
 ### What is the holodeck?
 
-(write 100+ words here)
+(write 100+ words here)    
+Holodeck is an enclosed, fictional room for entertainment and recreational activities. Everything in holodeck, for instance the room setting, style and people can be created totally depends on the main character’s demands by voice control in Star Trek. Also, the objects and people in holodeck are not produced as a static or 2d visional state, rather they are vivid, interactive, touchable. The process of these holodeck amazing crazy things is based on the theory / achievement of transported matter, replicated matter, tractor beams, and shaped force fields where holographic images are projected. By contrast, now the VR tech is more about the programming and artificial intelligence. Hope the holodeck era is near though. :3      
+                                                                           (Ivy)
 
 
 ### Why do you think the holodeck is called the "holodeck"?
