@@ -28,3 +28,15 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - check out a DK2 from Game Center, and try to run the test scene in the Oculus Configuration Utility
 - install, download, and activate Unity v5.3.1p4 http://unity3d.com/unity/qa/patch-releases
 - watch + respond, Star Trek The Next Generation episode 1x15 “11001001” (free on Hulu: http://www.hulu.com/watch/441981)
+
+# VR TROUBLESHOOTING
+- install latest nvidia GPU drivers
+- restart computer
+- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before)
+- restart computer
+- open Oculus Config Utility, make sure it detects the DK2
+- if it detects DK2, create a user profile (press "+" at bottom of the window), then try "Demo Scene"
+
+# TROUBLESHOOTING
+- try going to C:\Users\{YOUR_USERNAME}\AppData\Local\Temp\Oculus Inc\ and run the correct OculusDisplayDriver___.msi
+- try using RiftMonitorDriver.msi
