@@ -30,14 +30,16 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - watch + respond, Star Trek The Next Generation episode 1x15 “11001001” (free on Hulu: http://www.hulu.com/watch/441981)
 
 # GENERAL VR INSTALLATION PROCESS (WINDOWS)
-- install latest nvidia GPU drivers
+- if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support
 - restart computer
 - install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before)
 - restart computer
-- plug in the DK2 USB and HDMI (you don't need the camera)
+- plug in the DK2 USB and HDMI (you don't need the camera yet)
 - open Oculus Config Utility, make sure it detects the DK2
-- if it detects DK2, create a user profile (press "+" at bottom of the window), then try "Demo Scene"
+- if it detects DK2, create a user profile (press "+" at bottom of the window)
+- when you have a user profile, you can now try "Demo Scene"
 
 # WINDOWS TROUBLESHOOTING
 - try going to C:\Users\{YOUR_USERNAME}\AppData\Local\Temp\Oculus Inc\ and run the correct OculusDisplayDriver___.msi
 - in that same folder, try running RiftMonitorDriver.msi
+- try using Oculus Runtime 0.7
