@@ -20,11 +20,13 @@ Holodeck is an enclosed, fictional room for entertainment and recreational activ
 ### In the episode, what are the limitations of the holodeck?
 
 (write 100+ words here)
+
 Holodeck actually appears to be somehow unlimited. It can recreate an environment where objects could be interacted deeply without any kind of wearable devices. (Wines to drink, intellectual AI and etc.)
 According to that episode only, there are some limitations.
 1. Confined space. It seems like the space of the virtual environment created by Holodeck is confined by the actual size of the Holodeck room. 
 2. Limited information. When Riker and Professor X questioned Minuet what Bynars were up to, Minuet claimed that she was not authorized to give out that information. However, that seems to be a limitation of the AI program, not necessarily the Holodeck itself.
 3. Too real. This might not sound like a limitation. However it does when you are too absorbed by it to escape from an abandon ship!!! When you cannot tell which is even more real between real life and a VR that basically satisfies you with everything you ask, it might be a "limitation."
+(Terry)
 
 
 ### What are the different user interfaces in this episode?
