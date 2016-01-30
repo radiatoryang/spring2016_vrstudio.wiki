@@ -60,9 +60,10 @@ HoloDeck, it’s an empty room which can create super realistic object and atmos
 
 
 ### Do you think Bynar aliens would enjoy the holodeck? Why or why not?
+(write 100+ words here)
+
 I'm not sure what kind of interaction a Bynar pair would even have with the holodeck. With Minuet and the two dudes, she was always one step ahead of them and was able to appeal to their desires. However, the Bynar think and process ideas so quickly that I'm not sure if the Holodeck could keep up. Then again, this is the only Star Trek episode I've seen so I'm not totally sure what the limitations of the Holodeck are. From the episode, it didn't seem like the Bynar are a particularly passionate/curious race, so I don't see them putting themselves in a similar situation as the one with Minuet. Perhaps they'd use it for running advanced tests on systems or other hypothetical situations.  Due to their binary form of thinking, I suppose there's a 50/50 chance that the would or wouldn't enjoy the Holodeck.
 (Michael Perez)
-(write 100+ words here)
 
 
 ### Google for other pages / materials relating to the Star Trek holodeck, and link to the URL and briefly summarize it. This can be other episodes or movies about the holodeck, or interesting articles or essays about the holodeck.
