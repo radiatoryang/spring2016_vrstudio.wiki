@@ -48,6 +48,14 @@ HoloDeck, it’s an empty room which can create super realistic object and atmos
 
 (write 100+ words here)
 
+The key moment that makes the humans suspicious of the holodeck would be how Minuet tries unreasonably hard to keep Jean-Luc with them.
+
+It is quite unnatural for a lady, especially for a virtual lady that is supposed to be programmed to offer whatever the humans want subconsciously, to keep an unwilling third wheel in the group. 
+
+When she said “Please don’t go. You can’t. Not yet.”, basically she is yelling out “Look at how suspicious I am”.
+
+Before that moment, I think Jean-Luc has always been a little cautious, if not suspicious, of the holodeck. Unlike Commander Riker, his judgment is not yet affected by romance. The way that he analyzes Mullet is calm and rational (computers could read the subtle signs that give off our humans’ emotion and creates virtual characters that adapt). He does not completely trust the Bynars. I think this would also reflect on his attitude towards the holodeck that has been upgraded by the Bynars. (Yun Li)
+
 
 ### What happens at the end, in the holodeck, and why?
 
