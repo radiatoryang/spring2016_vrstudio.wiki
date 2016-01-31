@@ -12,7 +12,7 @@ Holodeck is an enclosed, fictional room for entertainment and recreational activ
 "Deck" always represent a flat area, like "a deck of ship" or "a deck lead into room". It's a platform. Therefore we can make it clear that the word "holodeck" means "a platform for hologram". But why the word "deck" is applied instead of "platform"? I think because this equipment exist in the USS Enterprise (NCC-1701)，a space ship, so the word "deck" has multiple meaning that not only mean it's a platform for 3D imaging, but also is an high-tech system that exist in a sapace ship.
 
 (Lea)
-(The GitHub is not so friendly with me ,it's says I'm not a human.....so I use other's account. FFFFFFFK)
+(The GitHub is not so friendly with me ,it's says I'm not a human.....so I use my husband's account to post it. FFFFFFFK)
 (write 100+ words here)
 
 
