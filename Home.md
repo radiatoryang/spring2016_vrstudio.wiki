@@ -62,3 +62,13 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 # WINDOWS TROUBLESHOOTING
 - if you have any "DisplayLink" drivers installed, uninstall them
 - if you have any Nvidia 3D / surround settings enabled, disable it
+
+# MAC OSX TROUBLESHOOTING: 
+
+### "Health and Safety warning does not disappear when playing in Unity" >> how to disable the warning
+
+1) in MAC OSX terminal, type:
+launchctl setenv Oculus_LibOVR_HSWToggleEnabled 1
+
+2) then in Oculus Config Util, click "Advanced" button
+and disable the Health Safety Warning checkbox
