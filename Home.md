@@ -30,7 +30,8 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - using the Unity terrain tool and Environment package, build a cave and a landscape (remember: there cannot be holes in a terrain, the "cave" will have to be built out of cubes on top of a terrain)
 - the player should start in the cave, facing the wall
 - the cave should have a light source, and objects moving behind the player, and casting shadows onto the cave wall
-- the player should be able to turn around and hold spacebar to leave the cave, and achieve philosophical transcendence
+- the player should be able to turn around and hold spacebar to leave the cave, and achieve philosophical transcendence in the sunlight
+- MAKE SURE YOU ENABLE SHADOWS ON YOUR DIRECTIONAL LIGHT + TORCH LIGHT
 
 ### install and activate Maya 2016 (free 3 year license with @nyu.edu email address) http://www.autodesk.com/education/free-software/maya
 
