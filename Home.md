@@ -40,6 +40,5 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - when you have a user profile, you can now try "Demo Scene"
 
 # WINDOWS TROUBLESHOOTING
-- try going to C:\Users\{YOUR_USERNAME}\AppData\Local\Temp\Oculus Inc\ and run the correct OculusDisplayDriver___.msi
-- in that same folder, try running RiftMonitorDriver.msi
-- try using Oculus Runtime 0.7
+- if you have any "DisplayLink" drivers installed, uninstall them
+- if you have any Nvidia 3D / surround settings enabled, disable it
