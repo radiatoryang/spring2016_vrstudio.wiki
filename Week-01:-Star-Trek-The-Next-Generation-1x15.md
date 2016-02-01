@@ -71,6 +71,11 @@ Before that moment, I think Jean-Luc has always been a little cautious, if not s
 
 (write 100+ words here)
 
+Commander Riker returns to the holodeck to visit Minuet after the Bynars have left. However, Minuet has been replaced by an entirely different "woman," one who is more subdued and less responsive. She stares at him emptily, like a computer awaiting input. We find out later that Riker has tried a number of different inputs and absolutely none of them will bring back the woman of his dreams, to which Commander Picard notes that some relationships were simply not meant to work out. With this, Riker's immersion into Minuet's world is finally broken.  
+
+When the Bynars left, they took their code with them. Minuet was a part of their plans, an instrument fine tuned to Riker's wants and needs. She needed to be realer than any real human being, more charming, more intuitive. It can be assumed that the holodeck operates on a level that is still easily discernible from real life; the people it generates are two dimensional and easily manipulated, having no will other than that of the user's. However, Minuet's will was the same as the Bynars who programmed her, even as she seemed to be Riker's fantasy alone. This tension is what made her so enthralling. While Riker only desired companionship, the Bynars needed a program that could keep others distracted and recite their plea for aid when the time came. Thus their needs were more three dimensional, more expansive, more specific, and much more detailed than anything Riker could've dreamed up. Their coding was much more detailed to allow for such a huge task to be undergone (which seems appropriate from a race that keeps their entire existence on a hard drive.).The holodeck as it exists can only serve base needs, but the Bynar's coding allowed it to be so much more than that.
+
+So, long story short, the Bynars out-willed and out-coded Riker. 
 
 ### What's special about the Bynar aliens? How does that relate to technology?
 
