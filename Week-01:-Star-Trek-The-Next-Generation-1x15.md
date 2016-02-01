@@ -39,7 +39,8 @@ According to that episode only, there are some limitations.
 
 
 ### What are the different user interfaces in this episode?
-
+There's 2 types of interfaces in this episode. There's the keyboard interface and voice interface with the ship. The Bynars used only the screen interface with the ships computers. Voice interface was used by Riker and Picard mostly in the Holodeck. Admiral Frank Lantz advised Starfleet that having to use the screen as a interface in the Holodeck would break immersion and be no fun. That's why the screen interface becomes hidden once the Holodeck starts and only appears once requested. The voice interface is used to gain general information and more specific answers. The screen interface to get more detailed and amount of information. That is probably why the Bynars were only seen using the screen interface. Though they may have also bypassed the screen and communicated with the computer directly by plugging in to the ships's computer. Since they are technically plugged into their home world's computer always. 
+Tony Kao
 (write 100+ words here)
 
 
