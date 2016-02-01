@@ -20,6 +20,11 @@ Holodeck is an enclosed, fictional room for entertainment and recreational activ
 
 (write 100+ words here)
 
+Holodeck programs are created at run-time according to the user's instructions. Before entering the Holodeck, the user specifies the experience he or she would desires. The computer responds with questions which provide additional parameters to create a detailed, life-like scene for user's interaction. After the computer creates an approximation of the scene, The user has the ability to modify elements of the Holodeck scene to his or her liking. 
+The Holodeck run software that prompts the user and creates the scenes, seemingly from a bank of components in storage. Elements in the scene are generated from vague user descriptions like "sultry" and the computer is left to interpret the instructions with the best components available. Since Picard and Riker remark that this particular woman in the simulation is more realistic than those they've seen before, it seems that the A.I. elements are not procedurally generated but rather must follow a set of pre-written instructions. The alien race known as the Binars write the software for the Holodeck, as they are organic species that is most like an A.I. in the Star Trek universe.
+It's basically voice-operated, real-life Unity with AI components pre-installed. Written by aliens. 
+
+(Christian)
 
 ### In the episode, what are the limitations of the holodeck?
 
