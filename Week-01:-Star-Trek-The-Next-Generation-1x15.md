@@ -77,6 +77,8 @@ When the Bynars left, they took their code with them. Minuet was a part of their
 
 So, long story short, the Bynars out-willed and out-coded Riker. 
 
+(Bria)
+
 ### What's special about the Bynar aliens? How does that relate to technology?
 
 (write 100+ words here)
