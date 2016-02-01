@@ -84,7 +84,7 @@ So, long story short, the Bynars out-willed and out-coded Riker.
 
 (write 100+ words here)
 
-The Bynar aliens are a pair of genderless humanoid aliens that are employed by the Starfleet to make computer upgrades to the starships. Their names are Zero Zero, Zero One, One Zero, and One One. They understand and process information in Binary digits, thus making them perfect for making upgraders to the computer. They always work in pairs.
+The Bynar aliens are a pair of genderless humanoid aliens that are employed by the Starfleet to make computer upgrades to the starships. Their names are Zero Zero, Zero One, One Zero, and One One, and they always work in pairs. They understand and process information in Binary digits, thus making them perfect for making upgraders to the computer. They make a high pitched sound that they communicate in. The process information at a very fast rate and are constantly receiving it through a device they wear around their waist.
 
 ### Do you think Bynar aliens would enjoy the holodeck? Why or why not?
 (write 100+ words here)
