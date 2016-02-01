@@ -93,7 +93,11 @@ I'm not sure what kind of interaction a Bynar pair would even have with the holo
 
 ### Google for other pages / materials relating to the Star Trek holodeck, and link to the URL and briefly summarize it. This can be other episodes or movies about the holodeck, or interesting articles or essays about the holodeck.
 
-(write 100+ words here)
+http://www.digitaltrends.com/virtual-reality/vr-could-bring-arcades-back-from-the-dead/
+^
+This article discusses how VR will bring arcades back from the dead - because arcades have historically been the place to play technology that the average person couldn’t play at home. Star breeze Studios just announced that it will build a VR arcade in Los Angeles by this summer, named StarCade, and the article also references the VR Arcade in a warehouse in Melbourne, Australia that allows four players to battle zombies in a team. According to Digital Trends, the track that virtual reality is taking can be likened to the stationary experience of Star Trek’s holodeck - a trend they believe will end virtual reality development for the home and focus on virtual reality development in arcade like spaces. 
+
+(Missy) 
 
 (another person: write 100+ words here)
 
