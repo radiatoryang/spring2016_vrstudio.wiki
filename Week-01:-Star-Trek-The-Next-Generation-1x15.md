@@ -101,7 +101,11 @@ This article discusses how VR will bring arcades back from the dead - because ar
 
 (Missy) 
 
-(another person: write 100+ words here)
+http://gizmodo.com/how-close-are-we-to-creating-a-star-trek-like-holodeck-1719306848
+
+This article breaks down the different types of technology we would require to recreate the experience of the Holodeck as portrayed in Star Trek and how far off we are from each of them. The four technologies they discuss are holograms (which we have), solid holograms (which the article points out we can't even conceive of yet), Advanced A.I. (which we can fudge), and the ability to replicate non hologram objects. The most relevant part for VR development is probably the A.I. section. The article talks about how our A.I. isn't really at that level, but I think the experiential aspects they're referring too fall well within the realm of what game designers do.
+
+(Sam)
 
 (another person: write 100+ words here)
 
