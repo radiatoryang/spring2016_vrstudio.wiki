@@ -30,6 +30,7 @@
 - in a separate folder from your Unity 5 installation, install Unity 4.x http://unity3d.com/get-unity/download/archive
 - download the Oculus 0.4.4 Unity integration https://dl.dropboxusercontent.com/u/19887116/ovr_0.4.4_unity.zip, then unzip the .unitypackage
 - open Unity 4.x, make a new project, then import the .unitypackage (Import > Custom Package)
+- in Oculus Config Utility, make sure you use it in DESKTOP EXTENDED MODE and *NOT* "DIRECT MODE"
 
 # MAC OSX TROUBLESHOOTING: 
 
