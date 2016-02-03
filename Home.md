@@ -59,9 +59,16 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - if it detects DK2, create a user profile (press "+" at bottom of the window)
 - when you have a user profile, you can now try "Demo Scene"
 
-# WINDOWS TROUBLESHOOTING
+## WINDOWS TROUBLESHOOTING
 - if you have any "DisplayLink" drivers installed, uninstall them
 - if you have any Nvidia 3D / surround settings enabled, disable it
+
+# WINDOWS, NUCLEAR OPTION: use old runtime and old Unity version from 2014 (it won't be pretty, but it will work)
+- uninstall any previous Oculus runtime
+- install Oculus runtime 0.4.4 https://developer.oculus.com/downloads/pc/0.4.4-beta/Oculus_Runtime_for_Windows/
+- in a separate folder from your Unity 5 installation, install Unity 4.x http://unity3d.com/get-unity/download/archive
+- download the Oculus 0.4.4 Unity integration https://dl.dropboxusercontent.com/u/19887116/ovr_0.4.4_unity.zip, then unzip the .unitypackage
+- open Unity 4.x, make a new project, then import the .unitypackage (Import > Custom Package)
 
 # MAC OSX TROUBLESHOOTING: 
 
