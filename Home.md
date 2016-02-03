@@ -17,6 +17,9 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 ### HOW TO SUBMIT: READING RESPONSES
 - click on the reading for the week in the Wiki sidebar to the right
 
+### VR INSTALLATION PROCESS / TROUBLESHOOTING
+https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process-and-troubleshooting
+
 ***
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
