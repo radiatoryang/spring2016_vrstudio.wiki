@@ -29,11 +29,11 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ![allegory of the cave](https://dl.dropboxusercontent.com/u/19887116/allegory.jpg)
 
 ### build a cave allegory experience in Unity
-- learn about the allegory of the cave https://www.youtube.com/watch?v=Xkkarygi650
-- using the Unity terrain tool and Environment package, build a cave and a landscape (remember: there cannot be holes in a terrain, the "cave" will have to be built out of cubes on top of a terrain)
+- learn about the allegory of the cave https://www.youtube.com/watch?v=Xkkarygi650 / https://en.wikipedia.org/wiki/Allegory_of_the_Cave
+- using the Unity terrain tool and Environment package, build a cave and a landscape (remember: there cannot be holes in a terrain, the "cave" will have to be built out of cubes on top of a terrain) http://docs.unity3d.com/Manual/script-Terrain.html
 - the player should start in the cave, facing the wall
-- the cave should have a light source, and objects moving behind the player, and casting shadows onto the cave wall
-- the player should be able to turn around and hold spacebar to leave the cave, and achieve philosophical transcendence in the sunlight
+- the cave should have a light source, and objects moving behind the player, and casting shadows onto the cave wall http://docs.unity3d.com/Manual/ShadowOverview.html
+- the player should be able to turn around and hold spacebar to leave the cave, and "achieve philosophical transcendence in the sunlight"
 - MAKE SURE YOU ENABLE SHADOWS ON YOUR DIRECTIONAL LIGHT + TORCH LIGHT
 
 ### install and activate Maya 2016 (free 3 year license with @nyu.edu email address) http://www.autodesk.com/education/free-software/maya
