@@ -1,12 +1,24 @@
-# GENERAL VR INSTALLATION PROCESS (WINDOWS)
+# VR INSTALLATION FOR WINDOWS
 - if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support
 - restart computer
-- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before)
+- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before) https://developer.oculus.com/downloads/
 - restart computer
+- proceed to "VR TEST PROCESS" section below to make sure it's working
+
+# VR INSTALLATION FOR MAC OSX
+- download and install Oculus Runtime 0.5 for Mac https://developer.oculus.com/downloads/
+- proceed to "VR TEST PROCESS" section below to make sure it's working at all (it will probably be half broken)
+- go to OSX System Preferences > Display, check "Mirror Display", click "Gather Windows"
+- in the "Rift DK2" window, set it to rotate 90 degrees
+- do "VR TEST PROCESS" again to verify the VR display is correct
+
+# VR TEST PROCESS
 - plug in the DK2 USB and HDMI (you don't need the camera yet)
-- open Oculus Config Utility, make sure it detects the DK2
+- open Oculus Configuration Utility, make sure it detects the DK2
 - if it detects DK2, create a user profile (press "+" at bottom of the window)
 - when you have a user profile, you can now try "Demo Scene"
+
+***
 
 ## WINDOWS TROUBLESHOOTING
 - if you have any "DisplayLink" drivers installed, uninstall them
