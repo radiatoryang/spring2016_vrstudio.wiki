@@ -38,7 +38,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 
 ### install and activate Maya 2016 (free 3 year license with @nyu.edu email address) http://www.autodesk.com/education/free-software/maya
 
-### read Hamlet on the Holodeck ch. 1 (check Slack for PDF excerpt)
+### read Hamlet on the Holodeck ch. 1 (check Slack for PDF excerpt) and add notes to our wiki page about the reading https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-02:-Hamlet-On-The-Holodeck,-Ch-1
 
 ***
 
