@@ -2,6 +2,10 @@
 
 ## please sign your name with each response
 
+***
+
+***
+
 ### What happens to Lucy/Janeway in the beginning of ch. 1? (pg. 14) Why is it interesting?
 
 (add words here)
