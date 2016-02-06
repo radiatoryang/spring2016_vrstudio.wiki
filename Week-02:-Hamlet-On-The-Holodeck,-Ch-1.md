@@ -38,6 +38,10 @@
 
 (add words here)
 
+In the Tek War, “Tek” is set as a dangerous, illegal, addictive, mind-altering digital drug in the form of microchip which can make people hallucinogenic. For example, as Murray said, in the first episode of Tek War, the protagonist is paralyzed by the powerful digital drug (aka Tek—could be thought as a program technology). The relation of Tek in the TV series (1989) and VR (now) can be divided into two: (1) the similar/right inference: they do have the effect of simulated reality to allow people to get more immersion, even cannot distinguish if what happened in front of people is true.
+(2) not too right/paradox part: In Tek War, “tek" —a virtual reality technology are equally set as the source of addiction, destitution, violence and death; however, VR now as the new modern tech is not.
+(Ivy)
+
 ### what happens in Lawnmower Man? how is it related to VR? (pg. 24)
 
 (add words here)
