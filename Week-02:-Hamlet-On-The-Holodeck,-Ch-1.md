@@ -8,6 +8,8 @@
 
 ### What happens to Lucy/Janeway in the beginning of ch. 1? (pg. 14) Why is it interesting?
 
+Lucy/ Janeway was participating a holonovel. She played as Lucy, a role of that virtual literature. She interacted with the characters and the virtual environment deeply in various ways as we have seen in the Star Trek episode last week. What's interesting is that Janeway ROLEPLAYED her character in a certain narrative context where she had a prompt to improvise and she had certain rules to behave to. She seemed to be very invested into the characters. It also seems like she had been involved into that holonovel for continuous period of time. Lucy showed a great sense of separating reality and virtual reality because she could decisively shut down the holonovel and return to work. However, I doubt if she could keep being this calm towards the conflict between reality and VR. She seemed to be super emotionally invested into the holonovel. And participating the holonovel did become her no.1 entertainment 'cause the first thing she did when she was off duty was almost turning the holonovel on.
+(Terry)
 (add words here)
 
 ### on page 15-16, Murray describes the different holodeck programs in Star Trek -- what is the pattern / what do they have in common?
