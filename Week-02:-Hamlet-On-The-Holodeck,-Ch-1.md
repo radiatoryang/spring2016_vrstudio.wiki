@@ -37,6 +37,7 @@ The televisor parlors allow people to interact with the characters on screen. Th
 
 This corresponds with the common fears of VR becoming addictive. The tv walls offer up an entire world of catharsis without any sort of substance. It's all feeling, and feeling without consequence or work. The common fear with VR is that it will similarly portray a world that is so addictive that it becomes more real to us than the world we live in, that we become deadened to everything that is going on around us. 
 
+(Bria)
 
 ### what is a "simstim" from Neuromancer, and how is it related to VR? (pg. 22-23)
 
