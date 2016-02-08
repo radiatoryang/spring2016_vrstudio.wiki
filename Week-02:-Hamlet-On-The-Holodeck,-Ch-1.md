@@ -33,7 +33,10 @@ Tony Kao)
 
 ### what's important about the television walls in Fahrenheit 451, and how is related to VR? (pg 20-21)
 
-(add words here)
+The televisor parlors allow people to interact with the characters on screen. The stories they portray are extremely nonlinear and incoherent, dazzling the audiences with bursts of color and violence and rapid fire clips. It's obvious to the on looker Montag how fictional the world it portrays is; even the more subtle image of a woman drinking orange juice and smiling disturbs him when he realizes that that doing both at the same time is simply impossible. However, this weird mix of images still manages to enthrall the housewives. In fact, this world has become more real and more pressing than the one that they actual live in. They are totally unfazed by the mention of war. The danger is not real to them.
+
+This corresponds with the common fears of VR becoming addictive. The tv walls offer up an entire world of catharsis without any sort of substance. It's all feeling, and feeling without consequence or work. The common fear with VR is that it will similarly portray a world that is so addictive that it becomes more real to us than the world we live in, that we become deadened to everything that is going on around us. 
+
 
 ### what is a "simstim" from Neuromancer, and how is it related to VR? (pg. 22-23)
 
