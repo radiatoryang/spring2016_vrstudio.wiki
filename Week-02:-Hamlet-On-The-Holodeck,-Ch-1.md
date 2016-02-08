@@ -59,7 +59,12 @@ In the movie lawnmower a scientist tries to take a simple Gardner and test his n
 
 ### to Murray, what is the difference between utopian VR, and dystopian VR? (pg. 25)
 
-(add words here)
+To Murray, utopian VR is an output and manifestation of the person's innermost thoughts and desires. He mentions that it brings out interesting insights into a person's personality like the revelation of Captain Jean Luc Picard's love for noir films. On the other hand, dystopian VR brings the person facto face with his innermost fears, worries and sorrows, like seeing distant a distant loved one of being discouraged by their parent. 
+On the whole, utopian and dystopian storytelling/works of fiction hep us understand the world around us and what it is to be human.
+
+
+
+
 
 ### what does Murray think of "transparency" in terms of narrative technology? (pg. 26)
 
@@ -67,5 +72,7 @@ To Murray, in terms of narrative technology, "transparency"  could be refer to t
 I think that is an interesting way to look at narrative technology. So far, my experience of “transparent” all depends on the quality of story itself but not the medium. But I guess that is just because I have been so used to the current medium that I would simply enjoy it without thinking too much. It is true that new technology is easy to arouse people's concern and fear, thus making it easier to be aware than traditional technology .
 
 (Yun Li)
+
+
 
 ### 
