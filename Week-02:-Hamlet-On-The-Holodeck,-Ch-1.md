@@ -13,7 +13,7 @@ Lucy/ Janeway was participating a holonovel. She played as Lucy, a role of that 
 (add words here)
 
 ### on page 15-16, Murray describes the different holodeck programs in Star Trek -- what is the pattern / what do they have in common?
-
+The holodeck program in “The next Generation” version is much similar to the simulation game, which Riker try to generate the scene and the character to interact with. On the other hand, Janeway’s version is more similar to the role playing game. The protagonists don’t play the character as a 4th wall intruder, instead the player take part into the scene, a certain conventional odd drama or fairytales. These VR program have many thing in common, such as creating a realistic world for player to experience, instant response and human’s perception detection. Both VR program have the ability to blur the edge between 2 worlds. (Keng-Kai)
 (add words here)
 
 ### according to Murray, what happens to Lucy/Janeway later? (pg. 17) Why is it significant?
