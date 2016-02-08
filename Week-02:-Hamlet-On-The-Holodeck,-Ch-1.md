@@ -73,6 +73,7 @@ I think that is an interesting way to look at narrative technology. So far, my e
 
 (Yun Li)
 
+According to Murray, eventually “all successful story-telling medium become ’transparent’: we lose consciousness of the medium and see neither print nor film but only the power of the story itself.” Stories used to be written on paper, shown on screen as forms of story-telling, but with the technic of virtual reality they do not need to be attached to any media, but could make direct contact by themselves to their audience. The audience will care less and less about through which form of media they receive the story, but more and more about the story itself. To reach such level of “make believe”, we need the “same level of expressiveness” of digital art as the “older media”.  (Noca)[0w0 seems I was writing my answer when someone else was answering it, too]
 
 
 ### 
