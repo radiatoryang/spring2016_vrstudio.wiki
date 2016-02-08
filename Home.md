@@ -24,6 +24,15 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 3, due Feb 15
+### recreate our classroom inside Maya and let us experience it in Unity VR
+- model a chair (we'll do this in lab)
+- model a table 
+- model the whole room (focus on proportion, color, and scale)
+- assign proper materials to everything (blue, white, gray; transparent glass windows; etc.)
+
+### read a short story called "The Veldt" by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm (wiki page URL will be here soon)
+
 # WEEK 2, due Feb 8
 
 ![allegory of the cave](https://dl.dropboxusercontent.com/u/19887116/allegory.jpg)
