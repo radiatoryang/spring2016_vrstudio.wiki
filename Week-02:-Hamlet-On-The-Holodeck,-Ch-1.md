@@ -26,7 +26,9 @@ The holodeck program in “The next Generation” version is much similar to the
 
 ### what is a "feely" from Brave New World, and how is it related to VR? (pg 18-19)
 
-(add words here)
+(It's a theater of some sorts, where people watch what's on screen and feel what's on screen. There's a knob
+on the chair and if held, the sensations on screen will be sent to the viewer. If a kiss happens on screen you will feel the kiss and all that comes with it. It's related to VR because it's this sense that people will lose their humanity because of the power of the illusion. The "illusion" is real as "real life" or even better. VR also has the same concerns that people will just become brainless and only seek out the VR.
+Tony Kao)
 
 ### what's important about the television walls in Fahrenheit 451, and how is related to VR? (pg 20-21)
 
