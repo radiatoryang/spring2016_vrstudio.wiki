@@ -35,6 +35,7 @@ Lucy/ Janeway was participating a holonovel. She played as Lucy, a role of that 
 ### what is a "simstim" from Neuromancer, and how is it related to VR? (pg. 22-23)
 
 (add words here)
+In Neuromancer, the way for entering the virtual world is passing information between neurons and cyberspace. Simstim from Neruomancer is a way of displaying a world to one person through another person’s consicousness by simulating stimulation. I think simstim provides a concept that the interaction in virtual world is not merely between the person and unreal environment, but also between two people in real life. Also, it is a new way to build up a virtual world that is extremly close to a real one, since it collects information of what a real person feels in reality , and represent those information to the other one. Observing world through other’s eyes will become possible with the help of simstim. (Bunny)
 
 ### what was "tek" in Tek War, and how is it related to VR? (pg. 23)
 
