@@ -24,6 +24,8 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+![](http://cdn2-www.craveonline.com/assets/uploads/2012/06/file_191033_0_Deadmouse-Veldt-642x362.jpg)
+
 # WEEK 3, due Feb 15
 ### take at least 2 photos of the classroom (for reference)
 
