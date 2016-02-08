@@ -25,6 +25,8 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ***
 
 # WEEK 3, due Feb 15
+### take at least 2 photos of the classroom (for reference)
+
 ### recreate our classroom inside Maya and let us experience it in Unity VR
 - model a chair (we'll do this in lab)
 - model a table 
