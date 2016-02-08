@@ -18,7 +18,7 @@ The holodeck program in “The next Generation” version is much similar to the
 
 ### according to Murray, what happens to Lucy/Janeway later? (pg. 17) Why is it significant?
 
-(add words here)
+She and the rest of the crew are trapped in another holodeck esque illusion. Janeway meets an illusion of her lover and despite many initial protestations, she eventually succumbs to the illusion after she kisses the image of "Mark". This is significant because it shows the dark side this type of immersive experience. When the experience mimics reality so completely, the difficulty of distinguishing it from said reality robs you of your agency. It is for this reason that Janeway later deletes the holographic character on the holodeck, to prevent herself from being vulnerable again. (Sam)
 
 ### is there a connection between the Lucy/Janeway incident and the Allegory of the Cave?
 
