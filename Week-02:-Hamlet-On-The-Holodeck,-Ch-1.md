@@ -22,7 +22,8 @@ She and the rest of the crew are trapped in another holodeck esque illusion. Jan
 
 ### is there a connection between the Lucy/Janeway incident and the Allegory of the Cave?
 
-(add words here)
+(The Lucy incident plays itself out as an adversarial invocation of the Allegory of the Cave. The scene is first established with Janeway as the prototypical philosopher hero, who is embroiled within the Gothic-styled cave of her own creation. She interacts with it freely and willingly as a participant but is simultaneously aware of its boundaries and unreality. The antagonists of the episode are as if the Cave were a sentient being, reaching out for more subjects to tie down and force into viewing its blank wall of eternity. The climax mentioned shows even Janeway, the "philosopher" herself ultimately being subdued to the reality of the cave when her emotions are toyed with and her lover is revealed. 
+Christian)
 
 ### what is a "feely" from Brave New World, and how is it related to VR? (pg 18-19)
 
