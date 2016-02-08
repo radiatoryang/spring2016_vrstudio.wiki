@@ -64,6 +64,9 @@ In the movie lawnmower a scientist tries to take a simple Gardner and test his n
 ### what does Murray think of "transparency" in terms of narrative technology? (pg. 26)
 
 (add words here)
+To Murray, in terms of narrative technology, "transparency"  could be refer to the degree of people's awareness of medium. If certain narrative technology becomes truly "transparent", then it has successfully make people ignore the medium that they are using but simply immerse in the story. 
+I think that is an interesting way to look at narrative technology. It is true that new technology is easy to arouse people's concern and fear, thus making it easier to be aware than traditional technology .
+
+(Yun Li)
 
 ### 
-
