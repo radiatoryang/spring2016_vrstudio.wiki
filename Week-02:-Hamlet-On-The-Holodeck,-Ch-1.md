@@ -62,6 +62,9 @@ In the movie lawnmower a scientist tries to take a simple Gardner and test his n
 To Murray, utopian VR is an output and manifestation of the person's innermost thoughts and desires. He mentions that it brings out interesting insights into a person's personality like the revelation of Captain Jean Luc Picard's love for noir films. On the other hand, dystopian VR brings the person facto face with his innermost fears, worries and sorrows, like seeing distant a distant loved one of being discouraged by their parent. 
 On the whole, utopian and dystopian storytelling/works of fiction hep us understand the world around us and what it is to be human. (Nilomee)
 
+In the dystopian view of virtual reality, the more persuasive the medium, the more dangerous. According to Murray, when we succumb to the virtual reality as real then we "surrender reason" at the cost of our humanity. New technology strips its audience of language and culture and transforms them to a state of "abject bestiality," yielding, "without resistance, to the child's desire for instant gratification." On the flip side, the utopian VR is humane and meaningful story, yielding rich avenues for emotional and creative output - providing a way to further humanity instead of destroying it. (Missy) 
+ 
+
 
 
 
