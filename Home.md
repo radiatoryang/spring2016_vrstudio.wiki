@@ -36,7 +36,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 - in Unity, assign proper materials to everything (blue, white, gray; transparent glass windows; etc.)
 - in Unity, make copies of the chair and tables, and arrange it like a classroom
 
-### read a short story called "The Veldt" by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm (wiki page URL will be here soon)
+### read a short story called "The Veldt" by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm (note: this transcription is wrong, "bad" should read "had") https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-03:-The-Veldt
 
 # WEEK 2, due Feb 8
 
