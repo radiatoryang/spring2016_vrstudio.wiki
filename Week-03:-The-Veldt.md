@@ -33,6 +33,7 @@ Additionally, there is an implied physical component of programming to the room 
 
 ### How do the parents feel about the Nursery, vs. how do the children feel about the Nursery?
 
+Paternity and Matriarchy do no longer exist after they bought an automated house called "The Happylife Home”. The virtual reality room, Nursery, is able to reproduce their children’s imaginations through telepathy and compensate the knowledge and details which relate to the children fantasy wonder. In this respect, the room’s function and ability are too overpowered and hence the parents feel powerless and don’t know what they can do for the kids. They lack interaction with their kids and gradually realized how Nursery have change their life. In children’s aspect, they rely on Nursery too much, due to the fact that the real parents are unable to satisfy their needs and desire. As a consequence, they prefer to have a Santa (Nursery) rather than unrelated people (parents) who tend to take away everything they desire. In brief, Nursery has occupied more portions than their parents do in the children’s life, and thus they don’t regard the parents as the important people in their life. (Keng-Kai)
 (add response here)
 
 
