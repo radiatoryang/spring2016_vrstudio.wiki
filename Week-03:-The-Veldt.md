@@ -4,6 +4,7 @@
 
 ### What are the different systems of the Nursery? Which senses does it affect?
 
+The Nursery is a ‘virtual reality room’ that can read the user’s thoughts and recreate them with dimensional accuracy within the space of the room. The walls of the room are made of crystal and have a super reactive, and super sensitive projection system embedded behind the glass screen. The have a mental tape film behind them where the ‘mental images’ are formed with astonishing clinical accuracy. The room also has a hidden odor phonics system that recreates the ambient smells of objects that are in the distance as well as nearby. Correspondingly, the sonic system of the room recreates the ambient sounds, and a temperature control system would adjust the room to that of the projected imagery. Physical objects could be imagined that were so real that you could sense the texture and taste them. For example, the room can recreate the heat and the blinding light of the sun, enough to make the user perspire; It can imitate the rustling of leaves, the cry of a vulture and the smell of a watering hole. the objects it is capable of creating are so real, that they can affect other physical objects brought into the room. In this way, the nursery had the system to affect all of the senses, i.e visual, olfactory, auditory, touch and taste. 
 (Nilomee)
 
 
