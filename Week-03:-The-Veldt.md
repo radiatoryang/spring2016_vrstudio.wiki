@@ -48,6 +48,7 @@ Paternity and Matriarchy do no longer exist after they bought an automated house
 
 
 ### What is the significance of the wallet?
+On the old wallet there were "The smell of hot grass" and "the smell of a lion", suggesting the "Nursery" made the environment, a space of Africa real, even including the smell. The wallet had "drops of saliva" on it, "been chewed", and "blood smears on both sides" showed that the things existing in the virtual world are more than illusion. They can physically interact with the real world. A lion in the Nursery can chew the wallet from real world, leaving drops of saliva, and blood stain of its prey. It also showed that the lion had the impulse to attack, as well as the possibility to succeed. Another question was, where was the blood on the wallet came from? The other animals created by the Nursery? Or lives from real life? (Noca)   
 
 (add response here)
 
