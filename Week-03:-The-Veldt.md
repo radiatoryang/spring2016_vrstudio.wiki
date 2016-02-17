@@ -60,9 +60,9 @@ On the old wallet there were "The smell of hot grass" and "the smell of a lion",
 
 ### This story was written in 1950. It was intended more to be about television. How is the Nursery similar to TV? What do we think about TV now?
 
-It is interesting to know that this story was written in 1950s, the period that is often called the "Golden Age of Television". This story clearly expresses the deep concern towards this relatively new-born technology. 
-The Nursery is similar to TV in the following ways:
-(1) Function: The Nursery, similar to TV, could display a "virtual world". And according to the story, the Nursery is also kind of addictive like TV.
-(2) Display Mode: Basically it creates the visual side of "virtual world" via screens (four walls and ceiling). So you still could vaguely feel the line between the "virtual world" and the real world because of your awareness of the walls.
-With AR and VR become popular in our life, nowadays perhaps things similar to TV could not be called "too real". Now computers and smartphone has gradually taken over the role of children's digital babysitter. For many people, TV is not "interactive" enough, thus making it less competitive comparing to other medium. 
+It is interesting to know that this story was written in 1950s, the period that is often called the "Golden Age of Television". This story clearly expresses the deep concern towards this relatively new-born technology.<br/> 
+The Nursery is similar to TV in the following ways:<br/>
+(1) Function: The Nursery, similar to TV, could display a "virtual world". And according to the story, the Nursery is also kind of addictive like TV.<br/>
+(2) Display Mode: Basically it creates the visual side of "virtual world" via screens (four walls and ceiling). So you still could vaguely feel the line between the "virtual world" and the real world because of your awareness of the walls.<br/>
+With AR and VR become popular in our life, nowadays perhaps things similar to TV could not be called "too real". Now computers and smartphone has gradually taken over the role of children's digital babysitter. For many people, TV is not "interactive" enough, thus making it less competitive comparing to other medium. <br/>
 (Yun Li)
