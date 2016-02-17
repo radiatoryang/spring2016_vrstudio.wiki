@@ -27,6 +27,8 @@ George calls it too real at the beginning because he feels the effects of the si
 
 ### Why do you think Lydia says it's "too real", later?
 Lydia says “too real” due to the real-like interactions with a lion. This lion owns features that belongs to wild lions in Africa. She is frightened by the lion when she first meets it, although she already knows this lion is not actually a live creature. As the lion moves close to her, startlingly detailed design about appearance of a lion and physical feelings of touching amaze Lydia. The yellow fur which looks like “exquisite French tapestry” prickles her. She can hear the sound of its breath and smell odor from its mouth. As the lion starts to attack Lydia and George, it not only invokes the brings natural fear of facing danger, but instinctive behaviors of self-protection. The virtual creature successfully influences a real person’s mood, thus Lydia feels it is like a real lion in the real world. (Bunny)
+
+She said its too real because the experience felt so real that she actually started to fear the unreal imagery and sound and smells. Instead of escapism\ entertainment, which is what you expect from a device like so it made her want to get away from the room, also its started to question her kids and what going on in their mind because of this intense experience. its kind of ironic because its exactly what we shoot for when we practice VR, we are trying to create a believable experience that will affect  the user some how, however sometimes might get TOO REAL for some people (Eliran)
 (add response here)
 
 
