@@ -24,6 +24,18 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 4, due Feb 22
+
+### read Oculus Best Practices https://developer.oculus.com/documentation/intro-vr/latest/concepts/book-bp/
+
+### begin midterm project: "room experience"... prototype the basic space in Unity
+- what is your experience goal? (scare the player? replicate a real world space? make a theoretical argument?)
+- collect reference material (visual targets, inspirations) for your midterm project into a small moodboard
+- what will the interaction be? how does that fit with VR "best practices"?
+
+***
+***
+
 ![](http://cdn2-www.craveonline.com/assets/uploads/2012/06/file_191033_0_Deadmouse-Veldt-642x362.jpg)
 
 # WEEK 3, due Feb 15
