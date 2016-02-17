@@ -18,7 +18,8 @@ Additionally, there is an implied physical component of programming to the room 
 
 ### Why do you think it's called the Nursery?
 
-(add response here)
+Nursery by literal is an environment where you'd be provided with protection, care and satisfaction, which matches the system described in the story. This system can create an environment based on people's imagination. This system is designed to help children stay health. People iterate the environment according to their preferences. And people like Peter and Wendy, they become super reliant on the system after a period of time of using. They cannot live without the system. In this sense, this system literally becomes a nursery.
+(Terry) 
 
 
 ### Why do you think George says it's "too real", at the beginning?
