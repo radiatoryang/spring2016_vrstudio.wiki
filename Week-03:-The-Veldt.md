@@ -1,6 +1,5 @@
 ### What is the Nursery?
 
-(Add response here)
 
 ### What are the different systems of the Nursery? Which senses does it affect?
 
@@ -44,7 +43,7 @@ Paternity and Matriarchy do no longer exist after they bought an automated house
 
 ### Why do you think the author Ray Bradbury chose an African veldt, vs. a rainforest, or a jungle, a beach, an island, etc.?
 
-(add response here)
+He chose the veldt because it is a place so far removed from the overly sanitized, clean, and well mannered world that these characters live in. There are also certain connotations that the veldt carries-- it is a place that is wholly animalistic, a place in which violence is not only commonplace but the way of life. His descriptions of the land emphasis its severity, its brutality. At the same time, the landscape is so open that it acts as a sort of theater to this violence. There is no place to run, as there is with a forest. The lions, the vultures, and the sun are all inescapable, and the landscape cannot be romanticized no matter how hard the parents try because it is silent, cruel, and terrofying. This is a dangerous and hostile place that the children should have no need for, yet do. At the same time, it is a great metaphor for the children's emotions towards their parents. 
 
 
 ### What is the significance of the wallet?
