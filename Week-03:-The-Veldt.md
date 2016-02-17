@@ -44,6 +44,7 @@ Paternity and Matriarchy do no longer exist after they bought an automated house
 (They actually don't know much about their children. They spend so much time in that damned nursery! They got the nursery because of convenience and status. Even before locking the nursery they seem to have some suspicions about not knowing them that well. George mentions that Peter has a high IQ and may have altered the nursery in some way. For dinner, the children already ate their ice cream and hotdogs and watches the parents eat. Everything is automated and any attempt by the parents to take it away was met with huge resistance by their children. They feel that they spoiled their children and can't take no for a answer anymore. They never stepped on them like "carpets".)
 Tony Kao
 
+The parents seem to have been distracted from their children (as their children have also been distracted from them) before they go into the nursery and witness its chaotic state. They love their children (dote on them and spoil them immensely) but don't seem to truly know or understand them well enough to explain the state of the nursery before they decide to lock it. In fact, they probably didn't even have a worry about their children before they entered the nursery - a stark contrast to the emotional climate that arises out of fear of the lions in the African jungle.  (Missy) 
 
 ### Why do you think the author Ray Bradbury chose an African veldt, vs. a rainforest, or a jungle, a beach, an island, etc.?
 
