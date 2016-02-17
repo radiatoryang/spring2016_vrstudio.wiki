@@ -24,8 +24,7 @@ Nursery by literal is an environment where you'd be provided with protection, ca
 
 ### Why do you think George says it's "too real", at the beginning?
 
-(add response here)
-
+George calls it too real at the beginning because he feels the effects of the simulated African climate, namely being sweaty and uncomfortable under the African sun. While in the context of the story he's merely assuaging his wife, it's an interesting comment because it implies an annoyance with reality. We often forget that in simulated environments like video games, many real life reactions get abstracted out. The effectiveness of the simulation of the Veldt by contrast recreates the totality of the environment, both the good (sights, smells, etc.) and the bad (sweat, dirt, etc.). (Sam)
 
 ### Why do you think Lydia says it's "too real", later?
 
