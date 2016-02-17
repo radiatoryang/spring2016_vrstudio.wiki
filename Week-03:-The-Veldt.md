@@ -1,5 +1,6 @@
 ### What is the Nursery?
-
+A kind of Holodeck. The Nursery is a room built to supply an immersive experience, placing the user into whatever simulated environment they desire. It responds to the user's thoughts/commands, and the environments can apparently become real if an emotion (such as anger) is strongly sustained in the room over a period of time. In the short story, the Nursery mostly simulates an African savanna or veld, down to the animals and heat.
+(Brian)
 
 ### What are the different systems of the Nursery? Which senses does it affect?
 
