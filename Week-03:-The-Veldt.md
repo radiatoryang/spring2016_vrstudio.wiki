@@ -41,7 +41,8 @@ Paternity and Matriarchy do no longer exist after they bought an automated house
 
 ### Before they lock the Nursery, how do the parents feel about their children?
 
-(add response here)
+(They actually don't know much about their children. They spend so much time in that damned nursery! They got the nursery because of convenience and status. Even before locking the nursery they seem to have some suspicions about not knowing them that well. George mentions that Peter has a high IQ and may have altered the nursery in some way. For dinner, the children already ate their ice cream and hotdogs and watches the parents eat. Everything is automated and any attempt by the parents to take it away was met with huge resistance by their children. They feel that they spoiled their children and can't take no for a answer anymore. They never stepped on them like "carpets".)
+Tony Kao
 
 
 ### Why do you think the author Ray Bradbury chose an African veldt, vs. a rainforest, or a jungle, a beach, an island, etc.?
