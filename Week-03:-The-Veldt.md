@@ -57,8 +57,8 @@ On the old wallet there were "The smell of hot grass" and "the smell of a lion",
 
 
 ### George is always emphasizing how much the Nursery costs ("we bought that room for the children")... why?
-
-(add response here)
+I think it's imply the parents actually spend money to please their children instead of spend their time to accompany with them. The result of avoiding this responsibility is their children got addictive with the virtual reality world. They emphasis how much the Nursery costs to express their deep regret, they cannot accept this result -- their children are trapped by the paranoia and serious disorders causes by the thing they gave to them, which is what they deserved.
+(Lea Liu)
 
 
 ### This story was written in 1950. It was intended more to be about television. How is the Nursery similar to TV? What do we think about TV now?
