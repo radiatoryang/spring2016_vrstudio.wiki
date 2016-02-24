@@ -24,6 +24,22 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 5, due Feb 29
+code from class:
+- [MouseLook.cs (simple)](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week04/Assets/scripts/MouseLook.cs)
+- [RaycastPaint.cs](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week04/Assets/scripts/RaycastPaint.cs)
+- [RaycastTrigger.cs](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week04/Assets/scripts/RaycastTrigger.cs)
+- [VRUtility.cs](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week04/Assets/scripts/VRUtility.cs)
+
+### work on midterm prototype
+- next week, bring a midterm prototype in Unity to test in class (remember: this is due in TWO WEEKS, do not make a big project) -- BE READY TO TEST *SOMETHING* WITH YOUR CLASSMATES
+
+### read game feel ch. 1 + ch. 9
+- read (or skim, at the very least) Game Feel ch. 1 and ch. 9 (check Slack #general for PDFs)
+
+***
+***
+
 # WEEK 4, due Feb 22
 
 ### read Oculus Best Practices https://developer.oculus.com/documentation/intro-vr/latest/concepts/book-bp/
