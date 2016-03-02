@@ -8,6 +8,14 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 6
+- playtest on March 7 (Monday)
+- short presentations / public stuff on March 9 (Wednesday)
+- deliverable (Standalone builds + 1 video + 1 screenshot + 1 paragraph description) due on March 14 (Monday)
+
+***
+***
+
 # WEEK 5, due Feb 29
 code from class:
 - [MouseLook.cs (simple)](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week04/Assets/scripts/MouseLook.cs)
