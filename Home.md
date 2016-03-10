@@ -7,6 +7,17 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ***
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
+# WEEK 7
+# MIDTERM DELIVERABLE DUE ON MARCH 14 (MONDAY)
+
+- make a standalone build (Windows if you are on Windows, OSX if you are on OSX) -- put it all in a .ZIP file
+- write 2 short paragraphs: (1) description of your thing, (2) your process (e.g. "first I prototyped the eyeball, but playtesters said it made them sick, so then I changed the eyeball to go slower...")
+- record a video of your VR game (use OBS; make sure you have both a webcam view of user wearing VR + in-VR view)... it is also recommended that you TALK A LITTLE in the video
+
+## TO TURN IT IN: message it all to me on Slack
+
+***
+***
 
 # WEEK 6
 - playtest on March 7 (Monday)
