@@ -16,21 +16,21 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ## DEVELOP: a very short conversation "vignette" between 2 humanoids
 
 ### create 2 rigged humanoid characters:
-- build and export a character in Adobe Fuse (Creative Cloud)
-- ... or use the (free) Autodesk Character Generator
-- ... or use a character from the Asset Store
+- build and export a character in Adobe Fuse (Creative Cloud) http://www.adobe.com/products/fuse.html
+- ... or use the (free) Autodesk Character Generator https://charactergenerator.autodesk.com/
+- ... or use a character from the Asset Store https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=popularity/query=category:8
 - ... or use a character you made yourself in Maya etc.
 
 ### generate a short conversation (4+ lines of dialogue):
 - record you and a partner, talking (you and partner can use same audio)
-- ... or use text-to-speech to synthesize voice over
+- ... or use text-to-speech to synthesize voice over https://www.google.com/search?q=text+to+speech+free+online&ie=utf-8&oe=utf-8
 - ... or take audio from a TV show or movie
 
 ### code the choreography and movement
 - for now, don't waste time on lipsync (if you are a code nerd and really really want lipsync, here's a cheap way: https://gist.github.com/wilg/12456d4bf54bcbc52b99 )
-- use animator IK functions to move arms / feet around
-- use animator LookAt function to change look direction
-- trigger other scripted animations if you want
+- use animator IK functions to move arms / feet around http://docs.unity3d.com/Manual/InverseKinematics.html
+- use animator LookAt function to change look direction http://docs.unity3d.com/ScriptReference/Animator.SetLookAtPosition.html
+- trigger other scripted animations if you want, too
 - let us "experience" the conversation, be ready to show something on Monday
 
 ***
