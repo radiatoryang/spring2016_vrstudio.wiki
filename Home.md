@@ -7,6 +7,37 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ***
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
+
+# WEEK 8 homework, due 3/28
+
+## READ: ch. 3 Hamlet on the Holodeck (PDF coming soon)
+- contribute to the class wiki on it: [INSERT LINK HERE]
+
+## DEVELOP: a very short conversation "vignette" between 2 humanoids
+
+### create 2 rigged humanoid characters:
+- build and export a character in Adobe Fuse (Creative Cloud)
+- ... or use the (free) Autodesk Character Generator
+- ... or use a character from the Asset Store
+- ... or use a character you made yourself in Maya etc.
+
+### generate a short conversation (4+ lines of dialogue):
+- record you and a partner, talking (you and partner can use same audio)
+- ... or use text-to-speech to synthesize voice over
+- ... or take audio from a TV show or movie
+
+### code the choreography and movement
+- for now, don't waste time on lipsync (if you are a code nerd and really really want lipsync, here's a cheap way: https://gist.github.com/wilg/12456d4bf54bcbc52b99 )
+- use animator IK functions to move arms / feet around
+- use animator LookAt function to change look direction
+- trigger other scripted animations if you want
+- let us "experience" the conversation, be ready to show something on Monday
+
+***
+
+***
+
+
 # WEEK 7
 # MIDTERM DELIVERABLE DUE ON MARCH 14 (MONDAY)
 
