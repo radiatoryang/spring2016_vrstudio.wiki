@@ -1,0 +1,56 @@
+1) do the reading (check Slack for PDF)
+2) fill-in an empty section with information, and sign it with your name
+
+***
+***
+
+### Birth of film: why does Murray think the myth of the birth of film persists? (people probably did NOT think the train was going to run them over) (pg. 65-66)
+
+[add response here]
+
+
+### Incunabula: what does it mean, what were they, why are they important? (66)
+
+[add response here]
+
+
+### "Additive form": what does Murray mean by additive form? What examples does she give? why does Murray dislike the word "multimedia"? (66-67)
+
+[add response here]
+
+
+### "ELIZA": how did the ELIZA chat program work? what is the point of the story with the vice president? (69-70)
+
+[add response here]
+
+
+### "DIGITAL ENVIRONMENTS ARE PROCEDURAL": what is Murray talking about? what example does Murray discuss? (71-73)
+
+[add response here]
+
+
+### "DIGITAL ENVIRONMENTS ARE PARTICIPATORY": what is Murray talking about? what example does Murray focus on? (76-77)
+
+[add response here]
+
+
+### "DIGITAL ENVIRONMENTS ARE SPATIAL": what is Murray talking about? what example does Murray focus on? (79-82)
+
+[add response here]
+
+
+### "DIGITAL ENVIRONMENTS ARE ENCYCLOPEDIC": what is Murray talking about? what examples does Murray focus on? (83-89)
+
+[add response here]
+
+
+### "memex": what was a memex? why is it important? (90-91)
+
+[add response here]
+
+
+### "Current narrative applications overexploit the digressive possibilities of hypertext and the gamelike features of simulation, but that is not surprising is an incunabular medium." -- UMMM WHAT DOES THAT MEAN??? (pg 93)
+
+[add response here]
+
+[add response here]
