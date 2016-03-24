@@ -1,4 +1,5 @@
 1) do the reading (check Slack for PDF)
+
 2) fill-in an empty section with information, and sign it with your name
 
 ***
