@@ -10,7 +10,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 
 # WEEK 8 homework, due 3/28
 
-## READ: ch. 3 Hamlet on the Holodeck (PDF coming soon)
+## READ: ch. 3 Hamlet on the Holodeck (check Slack for PDF)
 - contribute to the class wiki on it: [INSERT LINK HERE]
 
 ## DEVELOP: a very short conversation "vignette" between 2 humanoids
