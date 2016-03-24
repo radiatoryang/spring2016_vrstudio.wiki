@@ -11,7 +11,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 # WEEK 8 homework, due 3/28
 
 ## READ: ch. 3 Hamlet on the Holodeck (check Slack for PDF)
-- contribute to the class wiki on it: [INSERT LINK HERE]
+- contribute to the class wiki notes https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-08:-Hamlet-on-the-Holodeck,-Ch.-3
 
 ## DEVELOP: a very short conversation "vignette" between 2 humanoids
 
@@ -29,8 +29,8 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### code the choreography and movement
 - for now, don't waste time on lipsync (if you are a code nerd and really really want lipsync, here's a cheap way: https://gist.github.com/wilg/12456d4bf54bcbc52b99 )
 - use animator IK functions to move arms / feet around http://docs.unity3d.com/Manual/InverseKinematics.html
-- use animator LookAt function to change look direction http://docs.unity3d.com/ScriptReference/Animator.SetLookAtPosition.html
-- trigger other scripted animations if you want, too
+- use animator LookAt function to change look direction http://docs.unity3d.com/ScriptReference/Animator.SetLookAtPosition.html (remember to put it inside OnAnimatorIK(), not Update)
+- trigger other scripted animations if you want, too -- get free animations from the Mixamo store
 - let us "experience" the conversation, be ready to show something on Monday
 
 ***
