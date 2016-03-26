@@ -7,7 +7,7 @@
 
 ### Birth of film: why does Murray think the myth of the birth of film persists? (people probably did NOT think the train was going to run them over) (pg. 65-66)
 
-[add response here]
+According to Murray, it is possible that what happened in the Paris Cafe is exaggerated by storytellers. Before the invention of films, "photoplays", "cradle films" and other motion picture mediums had already appeared, people would've not be panicked about the Arrival of the Train in this case. What actually represented the birth of film is yet to be discovered. 
 
 
 ### Incunabula: what does it mean, what were they, why are they important? (66)
