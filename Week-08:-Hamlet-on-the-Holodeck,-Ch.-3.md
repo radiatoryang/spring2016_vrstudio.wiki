@@ -37,7 +37,9 @@ What Murry is meaning in procedural digital environment is that the computer gen
 
 ### "DIGITAL ENVIRONMENTS ARE SPATIAL": what is Murray talking about? what example does Murray focus on? (79-82)
 
-[add response here]
+Murray is trying to point out the unique character of digital environment, which allows user to move through space and navigate.</br>
+Murray gives many examples in this chapter, but he mainly focuses on the Zork to explain his ideas. Although it is only text-based, this game uses words to create a space that allows users to navigate and discover items. And as Murray says, actions in the scene could actually affect you. </br>
+Like in the door slam example that Murray gives, you could not cheat by secretly move a piece like you could  physically do in a board game , here computer commands has restrained your actions and truly place you in a new spot. That shows the navigation power of digital environment. (Yun Li)
 
 
 ### "DIGITAL ENVIRONMENTS ARE ENCYCLOPEDIC": what is Murray talking about? what examples does Murray focus on? (83-89)
