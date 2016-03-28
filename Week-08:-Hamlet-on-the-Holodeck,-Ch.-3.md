@@ -22,8 +22,7 @@ Additive art form refers to the original thinking about narrative films. Muarry 
 
 ### "ELIZA": how did the ELIZA chat program work? what is the point of the story with the vice president? (69-70)
 
-[add response here]
-
+ELIZA was a chat program created at MIT, which imitated a therapist. Users would sit at a terminal and send messages to ELIZA, who would perform some simple processing and then respond. Most of the processing involved switching out pronouns to make the sentence second person instead of first. The story with the vice president is significant because despite ELIZA's rudimentary programming, it was able to fool a living human being into believing ELIZA was real. As Murray writes, there was fear and discussion around whether or not it was possible to write a program that could be so persuasive. ELIZA was proof that that fear was well founded. On the flipside ELIZA appeared to function well as a therapist, so perhaps this was one instance where fooling the audience had its benefits. (Sam)
 
 ### "DIGITAL ENVIRONMENTS ARE PROCEDURAL": what is Murray talking about? what example does Murray discuss? (71-73)
 
