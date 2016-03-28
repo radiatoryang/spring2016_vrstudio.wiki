@@ -48,6 +48,7 @@ Like in the door slam example that Murray gives, you could not cheat by secretly
 We live in a world with access to the World Wide Web, a space so infinite that it encompasses an untold amount of resources. This creates a collective library of things that artists can pull from, and thus the scope of their storytelling is vastly expanded. Here she sites the website for the space drama Babylon Five and it's pictures of cast members and plot summaries; it gives newcomers a chance to get into the show and thus expands the show's audience, and it provides already loyal fans with background information that may not have been available directly through the actual show for a variety of reasons. At the same time, it allows these fans to come together and make their presence more known. They are able to influence the show. 
 She also talks about MUDs of the 90's that allowed players to create their own dungeons and link theirs up with other players. This is a collective creation often strongly influenced by previously existing worlds, allowing both for the unique creation of something which may not have otherwise existed as well as the fan-expansion of these worlds. As seen in Civilization, it also allows the player a certain amount of power and can easily accommodate the player's needs. 
 
+(Bria)
 
 ### "memex": what was a memex? why is it important? (90-91)
 
