@@ -55,7 +55,6 @@ She also talks about MUDs of the 90's that allowed players to create their own d
 
 
 ### "Current narrative applications overexploit the digressive possibilities of hypertext and the gamelike features of simulation, but that is not surprising is an incunabular medium." -- UMMM WHAT DOES THAT MEAN??? (pg 93)
-
-[add response here]
+I believe it means that in the time of the book's publishing (1997/1998), narrative in cyberspace was still in its infancy, and so many content creators were overusing some of its "newer" features, such as the ability to hop to any webpage from any other page via hyperlinks or the ability to grant players control over narratives in games. Murray noted that it was not surprising since virtual narrative was such a new concept, and expected the medium to evolve into using more sophisticated techniques as time went on, which seems to be the case (Brian).
 
 [add response here]
