@@ -27,7 +27,7 @@ ELIZA was a chat program created at MIT, which imitated a therapist. Users would
 
 ### "DIGITAL ENVIRONMENTS ARE PROCEDURAL": what is Murray talking about? what example does Murray discuss? (71-73)
 
-[add response here]
+What Murry is meaning in procedural digital environment is that the computer generates (naturally) a system that is  constrained to a set of rules coded by the programmer, the example Murray is using is ELIZA system with the algoritems he gave her to answer and continuing a conversation that will always make the user feel like its going somewhere thanks to the rules of the psychology therepy methods he embbeded into the software. ELIZA could go on and on as long as it get input to follow from the user (Eliran)
 
 
 ### "DIGITAL ENVIRONMENTS ARE PARTICIPATORY": what is Murray talking about? what example does Murray focus on? (76-77)
