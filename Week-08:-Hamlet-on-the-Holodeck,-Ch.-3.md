@@ -17,7 +17,7 @@ According to Murray, it is possible that what happened in the Paris Cafe is exag
 
 ### "Additive form": what does Murray mean by additive form? What examples does she give? why does Murray dislike the word "multimedia"? (66-67)
 
-[add response here]
+Additive art form refers to the original thinking about narrative films. Muarry points out that narrative films are considered as an art form of "photography plus theater" at first. She uses examples like the way to create suspense, character and mood and larger action which represent narrative films only told filmmakers how to use the camera to display and capture the world, and example of opposition of adding sound and color into the films to prove public's prejudice to narrative films. Like current narrative films are beyond the comprehension of people of the last century, the way to display narrative might surpass nowaday people's imagination in the future. Thus Murray thinks multimedia is in the same situation of narrative films. It should not merely be a multimedia because its potential still need to be discovered.(Bunny)
 
 
 ### "ELIZA": how did the ELIZA chat program work? what is the point of the story with the vice president? (69-70)
