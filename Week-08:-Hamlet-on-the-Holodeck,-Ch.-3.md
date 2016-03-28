@@ -48,7 +48,7 @@ She also talks about MUDs of the 90's that allowed players to create their own d
 
 ### "memex": what was a memex? why is it important? (90-91)
 
-[add response here]
+["memex" is a solution to threading through the mass of human experiences that was growing. There was so much information that there needed a way for people to be able to link them together. Bush came up with "associational indexing" as the way to organize the infinite web of human knowledge. To create oder within the chaos. It relates to hypertext and how people can make connections within sections and subsections to make order. (Tony)]
 
 
 ### "Current narrative applications overexploit the digressive possibilities of hypertext and the gamelike features of simulation, but that is not surprising is an incunabular medium." -- UMMM WHAT DOES THAT MEAN??? (pg 93)
