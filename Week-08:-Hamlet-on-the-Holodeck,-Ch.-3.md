@@ -14,7 +14,6 @@ According to Murray, it is possible that what happened in the Paris Cafe is exag
 
 According to the history of film making, I consider the term incunabula in the passage refers to Filoscope, which was the first flip book released on market. Before the celluloid was commonly used in the market, the concept of separating the images into different layers was not established. And thus people produced animation pages by pages in a rather harsh way. As a result Filoscope flip book became a good representation of animation during the time. It’s a prototype of animation that we still commonly use today.   ----Keng-Kai
 
-[add response here]
 
 
 ### "Additive form": what does Murray mean by additive form? What examples does she give? why does Murray dislike the word "multimedia"? (66-67)
