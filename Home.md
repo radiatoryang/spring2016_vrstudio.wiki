@@ -10,6 +10,10 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 
 # WEEK 9 homework, due April 4
 
+### code from class this week
+* [DanceLayerDemo.cs code](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week09/Assets/scripts/DanceLayerDemo.cs)
+* [Director.cs code](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week09/Assets/scripts/Director.cs)
+
 ### READ: Hamlet on the Holodeck ch. 4 "Immersion" (see Slack for PDF)
 - fill-in a "notes" entry on the class wiki
 
