@@ -8,6 +8,21 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 9 homework, due April 4
+
+### READ: Hamlet on the Holodeck ch. 4 "Immersion" (see Slack for PDF)
+- fill-in a "notes" entry on the class wiki
+
+### DEVELOP: a short *gaze-triggered* scripted sequence with humanoid figures
+- you can build off your scene from last week, but it'll probably be faster to start from scratch
+- use the "gaze trigger" HMD-based raycasting ([RaycastTrigger.cs code](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week04/Assets/scripts/RaycastTrigger.cs)) to let the player progress through the sequence
+- have at least 1 character walk around, ideally using the NavMesh techniques we learned
+- DIALOGUE IS OPTIONAL but encouraged
+- PLAYER MOVEMENT IS OPTIONAL
+
+***
+***
+
 # WEEK 8 homework, due 3/28
 
 ## READ: ch. 3 Hamlet on the Holodeck (check Slack for PDF)
