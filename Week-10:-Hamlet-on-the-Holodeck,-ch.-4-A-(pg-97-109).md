@@ -1,0 +1,70 @@
+# we're going to try reading Hamlet on the Holodeck slower, only 10-12 pages at a time, to see if that's better
+
+### why does Murray begin the chapter by discussing Don Quixote? (p. 97)
+
+(add 50-100 words here)
+
+
+### according to Murray, how does the computer "intensify" a reader's fantasy? (p. 98)
+
+(add 50-100 words here)
+
+
+### how does Murray define "immersion"? (p 98-99)
+
+(add 50-100 words here)
+
+
+### what were MUDs and newsgroups? (you might need to Google / Wikipedia this) (p. 99)
+
+(add 50-100 words here)
+
+
+### what is today's equivalent of MUDs and newsgroups, and do they have the same effect on us as Turkle (via Murray) claims they do? (p. 99)
+
+(add 50-100 words here)
+
+
+### what is a "transitional object" / "transitional experience"? (p. 100)
+
+(add 50-100 words here)
+
+
+### what's the point of the Peter Pan story? (p. 100-101)
+
+(add 50-100 words here)
+
+
+### what is the point of the "magic crayon" story "Harold and the Purple Crayon"? (p. 101-102)
+
+(add 50-100 words here)
+
+
+### what makes "participatory narrative" difficult? (p. 102-103)
+
+(add 50-100 words here)
+
+
+### why does Murray discuss the Daffy Duck cartoon ["Duck Amuck"](http://www.dailymotion.com/video/x2j6pt1)? (p. 104) 
+
+(add 50-100 words here)
+
+
+### what is a "visit" metaphor, and why is it useful? (p. 106)
+
+(add 50-100 words here)
+
+
+### what acts as the fourth wall in the [Jurassic Park ride at Universal Studios](https://www.youtube.com/watch?v=dO31qha0gLQ)? why is that? (p. 107)
+
+(add 50-100 words here)
+
+
+### what is one of Myst's biggest flaws, according to Murray? why is that a flaw? (p. 108-109)
+
+(add 50-100 words here)
+
+
+### why does Murray think [this crappy Star Trek Next Generation CD-ROM thing](https://www.youtube.com/watch?v=13oUXX8UdiI) "loses its immersive hold"? (p. 109)
+
+(add 50-100 words here)
