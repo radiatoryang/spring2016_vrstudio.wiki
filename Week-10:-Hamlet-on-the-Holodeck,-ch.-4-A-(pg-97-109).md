@@ -30,12 +30,12 @@
 (add 50-100 words here)
 
 
-### what's the point of the Peter Pan story? (p. 100-101)
+### what's the point of the story about the [Peter Pan fairies scene](https://www.youtube.com/watch?v=X2brvmx3vOk)? (p. 100-101)
 
 (add 50-100 words here)
 
 
-### what is the point of the "magic crayon" story "Harold and the Purple Crayon"? (p. 101-102)
+### what is the point of the "magic crayon" story ["Harold and the Purple Crayon"](https://www.youtube.com/watch?v=y14lhMhaWuk)? (p. 101-102)
 
 (add 50-100 words here)
 
