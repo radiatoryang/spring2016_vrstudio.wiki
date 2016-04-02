@@ -14,8 +14,8 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 * [DanceLayerDemo.cs code](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week09/Assets/scripts/DanceLayerDemo.cs)
 * [Director.cs code](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week09/Assets/scripts/Director.cs)
 
-### READ: Hamlet on the Holodeck ch. 4 "Immersion" (see Slack for PDF)
-- fill-in a "notes" entry on the class wiki
+### READ: the FIRST HALF (p.97-109) of Hamlet on the Holodeck ch. 4 "Immersion" (see Slack for PDF)
+- fill-in a "notes" entry on the class wiki https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-10:-Hamlet-on-the-Holodeck,-ch.-4-A-(pg-97-109)
 
 ### DEVELOP: a short *gaze-triggered* scripted sequence with humanoid figures
 - you can build off your scene from last week, but it'll probably be faster to start from scratch
