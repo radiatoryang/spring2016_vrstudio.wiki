@@ -1,7 +1,7 @@
 # we're going to try reading Hamlet on the Holodeck slower, only 10-12 pages at a time, to see if that's better
 
 ### why does Murray begin the chapter by discussing Don Quixote? (p. 97)
-
+Murray begins with a discussion of Don Quixote because he is a character who is completely immersed in the worlds created by books, seeing them as "more real than reality". His immersion into books draws obvious parallels to the fears of VR's immersive qualities. Don Quixote is brought up again later when discussing the distance art has to maintain to keep it's illusion/fantasy intact. In the second part of Don Quixote, the eponymous character meets people who have read the first part, muddying the waters of what is reality and what is fiction. (Sam)
 (add 50-100 words here)
 
 
