@@ -26,6 +26,7 @@ Murray begins with a discussion of Don Quixote because he is a character who is 
 
 
 ### what is a "transitional object" / "transitional experience"? (p. 100)
+A 'Transitional Object' is a physical object upon which emotions and memories can be projected. The object embodies, or becomes representational of these strong subjective elements, while still occupying a physical presence. The interaction with such an object that evokes 'magical feelings' is called a "Transitional Experience". Murray references D.W. Winnicot's study in child psychology to explain that a teddy bear is a transitional object for a child, because it comforts him by embodying memories of his mother soothing him as a small being. (Nilomee)
 
 (add 50-100 words here)
 
