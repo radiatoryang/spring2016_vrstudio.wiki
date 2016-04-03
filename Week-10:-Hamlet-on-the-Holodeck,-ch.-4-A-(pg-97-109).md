@@ -35,7 +35,7 @@ A 'Transitional Object' is a physical object upon which emotions and memories ca
 
 The story about the Peter Pan fairies scene is mainly about one important way to sustain the liminal trance: to prohibit participation. </br>
 
-In this story, when the actress who dressed up as Peter Pan speak to the audience, somehow the established distance is disappeared. Audience participation in this case is very awkward. This story tries to express that boundary is an important factor for making art. </br>
+In this story, when the actress who dressed up as Peter Pan speak to the audience, somehow the established distance is disappeared. Audience participation in this case is very awkward. This story tries to express that boundary is an important factor for making art. (Yun Li)</br>
 
 ### what is the point of the "magic crayon" story ["Harold and the Purple Crayon"](https://www.youtube.com/watch?v=y14lhMhaWuk)? (p. 101-102)
 
