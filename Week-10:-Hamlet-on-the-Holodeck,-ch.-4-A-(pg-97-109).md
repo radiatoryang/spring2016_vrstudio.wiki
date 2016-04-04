@@ -68,7 +68,7 @@ She compares Duck Amuck to Tristram Shandy, a book which thoroughly messed with 
 
 
 ### what is one of Myst's biggest flaws, according to Murray? why is that a flaw? (p. 108-109)
-One of Myst's biggest flaws is its inability to formulate an adaptive narrative
+One of Myst's biggest flaws is its inability to let the user experience an unfolding narrative. Although the game creates an intensely sensory immersive experiences. It's reductive environment, focus on puzzle solving with clues based on auditory cues and the likes force the player to engage his senses to advance in the game, but the still, static environments become repetitive and formulaic, eventually creating a mechanical experience rather than completely immersing the player.
 (Christian)
 
 
