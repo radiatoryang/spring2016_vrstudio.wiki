@@ -7,7 +7,8 @@ Murray begins with a discussion of Don Quixote because he is a character who is 
 
 ### according to Murray, how does the computer "intensify" a reader's fantasy? (p. 98)
 
-(add 50-100 words here)
+The computer creates a detailed and navigable space for readers to visit. Unlike a book, computer allows readers act out their fantasies in this world. Thus with a computer, readers do not merely can watch the fantasy content, but they also can interact with it. The computer intensify a reader's fantasy through the feeling of participating in the elaborately simulated world. (Bunny)
+
 
 
 ### how does Murray define "immersion"? (p 98-99)
