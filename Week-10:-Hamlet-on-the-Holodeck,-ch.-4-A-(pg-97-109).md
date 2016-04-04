@@ -39,8 +39,8 @@ The story about the Peter Pan fairies scene is mainly about one important way to
 In this story, when the actress who dressed up as Peter Pan speak to the audience, somehow the established distance is disappeared. Audience participation in this case is very awkward. This story tries to express that boundary is an important factor for making art. (Yun Li)</br>
 
 ### what is the point of the "magic crayon" story ["Harold and the Purple Crayon"](https://www.youtube.com/watch?v=y14lhMhaWuk)? (p. 101-102)
-The basic setting about “Harold and the purple crayon” is that Harold travels the fantasy spaces by using magical purple crayon to immediately establish an illusionary object to solve the problem and to fulfill his desire. However, in the end of the story, he can’t figure out the way back to reality by the purple crayon, then he looked up to the sky and saw black and white outline of the crescent moon, which represents external reality. (Keng-Kai)
-(add 50-100 words here)
+
+The basic setting about “Harold and the purple crayon” is that Harold travels the fantasy spaces by using magical purple crayon to immediately establish an illusionary object to solve the problem and to fulfill his desire. However, in the end of the story, he can’t figure out the way back to reality by the purple crayon, then he looked up to the sky and saw black and white outline of the crescent moon, which represents external reality. The point of purple crayon is that people can’t define a clear boundary between virtual environment and real world, and hence discovering the fourth wall could be the answer to this question. (Keng-Kai)
 
 
 ### what makes "participatory narrative" difficult? (p. 102-103)
