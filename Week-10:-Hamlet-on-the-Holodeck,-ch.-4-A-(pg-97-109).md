@@ -18,6 +18,7 @@ The computer creates a detailed and navigable space for readers to visit. Unlike
 
 ### what were MUDs and newsgroups? (you might need to Google / Wikipedia this) (p. 99)
 
+MUDs or "Multi-user Dungeons" are text based, real-time multiplayer virtual worlds that combine aspects of RPGs, PvP, interactive fiction, online chat, and combat style gameplay. In 1978 Roy Trubshaw, a student at Essex University, named the multi-user wizard adventure game he developed "MUD" (the first MUD) in tribute to the adventure game Zork after it was ported under the name "Dungen." Newsgroups were community sites that allowed players to provide and obtain the latest data or post questions about a MUD. (Missy)
 (add 50-100 words here)
 
 
