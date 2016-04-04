@@ -32,7 +32,9 @@ A 'Transitional Object' is a physical object upon which emotions and memories ca
 (add 50-100 words here)
 
 
-### what's the point of the story about the [Peter Pan fairies scene](https://www.youtube.com/watch?v=X2brvmx3vOk)? (p. 100-101)
+### what's the point of the story about the [Peter Pan fairies scene](https://www.youtube.com/watch?v=X2brvmx3vOk)? 
+The point of the peter pan example is to elaborate on breaking the immersion. Murry claims that Theater and cinema and any kinda of form of narrative arts is some kind of way to create virutal reality that we submit yourself into this is what happening right now. In the peter pan show in the high point of the show, the actor turns into the crowd and ask them to help him to save the fairy. This breaks the immersion and reveals to the crowd that this is just an act, suddenly the actor is no longer taking his part in the narrative and turn to the audience and tells us what to do. breaking the forth wall. (Eliran Vegh) 
+(p. 100-101)
 
 The story about the Peter Pan fairies scene is mainly about one important way to sustain the liminal trance: to prohibit participation. </br>
 
