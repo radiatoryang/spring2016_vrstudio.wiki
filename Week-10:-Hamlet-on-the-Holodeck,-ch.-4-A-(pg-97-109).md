@@ -24,7 +24,7 @@ MUDs or "Multi-user Dungeons" are text based, real-time multiplayer virtual worl
 
 ### what is today's equivalent of MUDs and newsgroups, and do they have the same effect on us as Turkle (via Murray) claims they do? (p. 99)
 
-Today's equivalent of MUDs and newsgroups are basically any form of social media (from websites like Twitter to dating and meetup sites), or any games that allow us to connect with people online like MMORPGs and the like. Sherry Turkle points out that online relationships are often seen as more private or exciting than real life, which is definitely still the case today. (Brian)
+Today's equivalent of MUDs and newsgroups are basically any form of social media (from websites like Twitter to dating and meetup sites), or any games that allow us to connect with people online like MMORPGs and the like. Sherry Turkle points out that online relationships are often seen as more private or exciting than real life, which is definitely still the case today. Just play Cibele for an example. (Brian)
 
 
 ### what is a "transitional object" / "transitional experience"? (p. 100)
