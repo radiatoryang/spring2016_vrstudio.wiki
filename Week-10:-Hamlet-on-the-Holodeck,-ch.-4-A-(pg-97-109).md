@@ -47,8 +47,7 @@ The basic setting about “Harold and the purple crayon” is that Harold travel
 
 
 ### what makes "participatory narrative" difficult? (p. 102-103)
-
-(add 50-100 words here)
+Because participatory can be bringing troubles and questions and we still need to find answers to them. Like the story of the little boy in Harold and the Purple Crayon, we might be scared by the things we created in the imaginary world. We might drowned in our own fantasy and forget about how to find the way out. These require us to find a way to "define the boundary conventions that will allow us to surrender to the enticements of the virtual environment", to "know how to enter the fictional world without disrupting it", to "be sure the imaginary actions will not have real results", and to "act on out fantasies without becoming paralyzed by anxiety". (Noca)
 
 
 ### why does Murray discuss the Daffy Duck cartoon ["Duck Amuck"](http://www.dailymotion.com/video/x2j6pt1)? (p. 104) 
