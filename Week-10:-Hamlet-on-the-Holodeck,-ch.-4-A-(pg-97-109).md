@@ -12,7 +12,7 @@ Murray begins with a discussion of Don Quixote because he is a character who is 
 
 ### how does Murray define "immersion"? (p 98-99)
 
-(add 50-100 words here)
+((Murray defines immersion as a takeover of all our sensations and be taken over by another reality. That immersion is like being submerged into water it and it covers every aspect of you. She says that "It holds all of our attention, our whole perceptual apparatus. It can be a overload of sensations in the mind also. (Tony) )
 
 
 ### what were MUDs and newsgroups? (you might need to Google / Wikipedia this) (p. 99)
