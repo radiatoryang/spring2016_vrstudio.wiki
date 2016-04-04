@@ -68,8 +68,8 @@ She compares Duck Amuck to Tristram Shandy, a book which thoroughly messed with 
 
 
 ### what is one of Myst's biggest flaws, according to Murray? why is that a flaw? (p. 108-109)
-
-(add 50-100 words here)
+One of Myst's biggest flaws is its inability to formulate an adaptive narrative
+(Christian)
 
 
 ### why does Murray think [this crappy Star Trek Next Generation CD-ROM thing](https://www.youtube.com/watch?v=13oUXX8UdiI) "loses its immersive hold"? (p. 109)
