@@ -52,6 +52,7 @@ The basic setting about “Harold and the purple crayon” is that Harold travel
 
 ### why does Murray discuss the Daffy Duck cartoon ["Duck Amuck"](http://www.dailymotion.com/video/x2j6pt1)? (p. 104) 
 
+She compares Duck Amuck to Tristram Shandy, a book which thoroughly messed with the format by utilizing all black pages, sending the reader to different chapters, claiming that some chapters had been ripped out, and placing chapters out of order. Duck Amuck similarly plays with animation. Daffy Duck exits his stage and walks across blank spaces and weird backdrops as his physical form also changes shape. This is all to illustrate the power of illusion. Once the world has been established, the rules of it can be referenced and even broken and the world may still persist. Pointing out the limitations of its form will not break it. the duty of most early works of any medium is to explore this border between illusion and the real world and play with it.
 (add 50-100 words here)
 
 
