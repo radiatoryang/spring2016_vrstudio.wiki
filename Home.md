@@ -8,6 +8,21 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 10 homework, due April 11
+
+### code from class this week
+* [RobertWater.shader](https://github.com/radiatoryang/spring2016_vrstudio/blob/master/week10/Assets/RobertWater.shader)
+
+### DEVELOP: show some progress on your final project
+* this can be a sketch or detailed plan
+* this can also be a prototype in Unity
+
+### READ: Hamlet on the Holodeck Ch. 4B (second-half of chapter)
+* wiki notes forthcoming
+
+***
+***
+
 # WEEK 9 homework, due April 4
 
 ### code from class this week
