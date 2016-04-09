@@ -18,7 +18,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 * this can also be a prototype in Unity
 
 ### READ: Hamlet on the Holodeck Ch. 4B (second-half of chapter)
-* wiki notes forthcoming
+* ADD A 50-100 WORD NOTE ENTRY: https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-11:-Hamlet-on-the-Holodeck-ch4B-(p-110---125)
 
 ***
 ***
