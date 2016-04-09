@@ -42,4 +42,4 @@
 
 
 
-# next week, we'll read about the MUD rape that Murray alludes to -- it's a pretty famous, pretty important reading
+# next week, we'll read about the MUD crime that Murray alludes to... (cw: rape, sexual assault) -- it's a pretty important reading
