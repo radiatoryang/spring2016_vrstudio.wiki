@@ -11,12 +11,8 @@
 
 
 ***
-<html>
-<iframe src="https://player.vimeo.com/video/47883775" width="500" height="375" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-<p><a href="https://vimeo.com/47883775">SFCI Archive:: The Oz Project: Woggles (1992)</a> from <a href="https://vimeo.com/sfci">STUDIO for Creative Inquiry</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
-</html>
 
-### what was interesting about a "woggle"? (p 114)
+### what was interesting about a ["woggle"](https://vimeo.com/47883775)? (p 114)
 
 
 ### what was Murray's problem with the Tinkerbell-clapping scene in Peter Pan? what does she propose would've been better? (p. 115)
@@ -34,10 +30,7 @@
 ### what does Murray mean by "arousal"? (p. 119)
 
 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/vKM0nH6-NnI" frameborder="0" allowfullscreen></iframe>
-
-### what is Murray's commentary / point about this barn scene from Witness (1986)? (p. 120)
+### what is Murray's commentary / point about [this barn scene from Witness (1986)](https://www.youtube.com/watch?v=vKM0nH6-NnI)? (p. 120)
 
 
 ### in Neal Stephenson's "The Diamond Age", a "ractor" kills a gross player -- why does Murray say it is a "very professional solution"? (p. 122)
@@ -47,4 +40,6 @@
 
 
 
-## next week, we'll read about the MUD rape that Murray alludes to -- it's a pretty famous, pretty important reading
+
+
+# next week, we'll read about the MUD rape that Murray alludes to -- it's a pretty famous, pretty important reading
