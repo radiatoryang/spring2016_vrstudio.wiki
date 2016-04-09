@@ -42,4 +42,4 @@
 
 
 
-# next week, we'll read about the MUD crime that Murray alludes to... (cw: rape, sexual assault) -- it's a pretty important reading
+## next week, we'll read about the MUD crime that Murray alludes to... (cw: rape, sexual assault) -- it's a pretty important reading about how horrific VR will be if we let it
