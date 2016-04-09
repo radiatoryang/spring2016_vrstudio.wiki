@@ -11,9 +11,10 @@
 
 
 ***
-
+<html>
 <iframe src="https://player.vimeo.com/video/47883775" width="500" height="375" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/47883775">SFCI Archive:: The Oz Project: Woggles (1992)</a> from <a href="https://vimeo.com/sfci">STUDIO for Creative Inquiry</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+</html>
 
 ### what was interesting about a "woggle"? (p 114)
 
