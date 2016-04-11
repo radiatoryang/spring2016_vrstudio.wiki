@@ -24,7 +24,7 @@ Woggle is basically an oval shape creature with big eyes, created by Carnegie Me
 "ooc" means "out of character" in a MUD. In MUD players played as a character in the virtual world. By "ooc" a player may say something that his or her character will not say, for example contains informations from real world that not existing in the game world. It is significant because it lower the hallucination so much that lost the power of "make believe". You are in reality when you or someone around you ooc. (Noca)
 
 ### what does a "character sheet" do in a LARP? what part of Murray's theory does it exemplify? (p. 117)
-
+A character sheet in a LARP gives background information on the character and who they are. The point is the ground the Larper within the context of the character and how they would act within it. Within Murray's framework, the character sheet acts kind of like a mask you don. Reading through it is a sort of ritual that brings you into the game. (Sam)
 
 ### what would a LARP player need to know / understand in order to be good at playing as Ophelia? (p. 118)
 The LARP player would need to know about Ophelia as the fictional character in Shakespeare's play Hamlet - including her personal goals and motivations (her love for Hamlet and her aspiration to marry him) as well as minor goals and tensions between other characters. Murray writes that a minor goal, based on the play, might be to help her "brother get more money from their father."  (Missy) 
