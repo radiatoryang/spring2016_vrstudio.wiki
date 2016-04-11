@@ -1,10 +1,11 @@
 # second half of Chapter 4, pg 110-125, begins with "The Active Creation of Belief"
 
-### why is "willing suspension of disbelief" a bad phrase, and what does Murray propose instead? (p 110)
+### why is "willing suspension of disbelief" a bad phrase, and what does Murray propose instead? 
 The "willing suspension of disbelief" describes the "pleasurable surrender of the mind to an imaginative world" that can occur when a user deeply engages with a narrative material experiencing immersion. Murray rejects this phrase, deeming it inappropriately passive. Murray instead proposes the "active creation of belief", a phrase which she belongs better explains the process. She highlights the notion that immersion requires an intelligent, focusing of attention that cast users more as more active creators than passive consumers. (Christian)
 
 ### what was the telephone in Murray's 1980 interactive video, and why does Murray consider is successful? (p 111)
 
+The telephone was a picture of a phone with a keypad that could be clicked on. Participants were urged to call certain numbers based on the story's plot, and when they called any other number they were directed to an authentic Parisian out-of-service message. It was hugely popular amongst the participants. The success of the phone came from the fact that it was functionally being used to accomplish a goal. As Murray says, it became real through use. When creating interactive objects, they must be things that the player is allowed to create a story with, whose place in this world they understand and accept because it serves a known purpose. Being able to interact with objects successfully creates a sort of feedback loop, encouraging the player to interact with other objects more and more and thus believe more and more about the world. (Bria)
 
 ### what does Murray mean by "structure participation with a mask"? also, give an example of a "mask" (p. 113)
 
