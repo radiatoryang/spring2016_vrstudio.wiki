@@ -26,6 +26,8 @@ Woggle is basically an oval shape creature with big eyes, created by Carnegie Me
 
 
 ### what would a LARP player need to know / understand in order to be good at playing as Ophelia? (p. 118)
+The LARP player would need to know about Ophelia as the fictional character in Shakespeare's play Hamlet - including her personal goals and motivations (her love for Hamlet and her aspiration to marry him) as well as minor goals and tensions between other characters. Murray writes that a minor goal, based on the play, might be to help her "brother get more money from their father."  (Missy) 
+
 
 
 ### what does Murray mean by "arousal"? (p. 119)
