@@ -21,6 +21,7 @@ Woggle is basically an oval shape creature with big eyes, created by Carnegie Me
 
 
 ### what did "ooc" mean in a MUD? why is it significant? (p 116)
+"ooc" means "out of character" in a MUD. In MUD players played as a character in the virtual world. By "ooc" a player may say something that his or her character will not say, for example contains informations from real world that not existing in the game world. It is significant because it lower the hallucination so much that lost the power of "make believe". You are in reality when you or someone around you ooc. (Noca)
 
 ### what does a "character sheet" do in a LARP? what part of Murray's theory does it exemplify? (p. 117)
 
