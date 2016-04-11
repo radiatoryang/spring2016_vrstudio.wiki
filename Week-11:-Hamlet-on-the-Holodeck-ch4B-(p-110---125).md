@@ -9,7 +9,7 @@ The telephone was a picture of a phone with a keypad that could be clicked on. P
 
 ### what does Murray mean by "structure participation with a mask"? also, give an example of a "mask" (p. 113)
 
-Structure participation with a mask is a way to let players alternate identities in the fictional world, and sets off participants from ordinary people. The mask is a sign which means players are now acting as another role instead of acting themselves. Like a player has to select an avatar before enter the game world. The avatar is a kind of mask, which presents player's identity and appearance in game, at same time reinforces the experience of being a member of game world. (Bunny)
+Structure participation with a mask is a way to let players alternate identities in the fictional world, and to sets off participants from ordinary people. The mask is a sign which means players are now acting as another role instead of acting themselves. Like a player has to select an avatar before enter the game world. The avatar is a kind of mask, which presents player's identity and appearance in game, at same time reinforces the experience of being a member of game world. (Bunny)
 
 ***
 
