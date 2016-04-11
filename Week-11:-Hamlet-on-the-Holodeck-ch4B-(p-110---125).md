@@ -32,7 +32,8 @@ The LARP player would need to know about Ophelia as the fictional character in S
 
 
 ### what does Murray mean by "arousal"? (p. 119)
-
+What Murray means is the realness of it. It can't be real enough that it stops being pleasurable in a way. She says like in scary movies if it is scary where audiences start to turn away from the movie than that pleasurable sense is gone. It must be regulated and if it exceeds the limits then the immersion will be broken.
+(Tony)
 
 ### what is Murray's commentary / point about [this barn scene from Witness (1986)](https://www.youtube.com/watch?v=vKM0nH6-NnI)? (p. 120)
 
