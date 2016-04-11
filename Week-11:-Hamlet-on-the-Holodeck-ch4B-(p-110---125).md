@@ -22,7 +22,6 @@ Woggle is basically an oval shape creature with big eyes, created by Carnegie Me
 
 ### what did "ooc" mean in a MUD? why is it significant? (p 116)
 
-
 ### what does a "character sheet" do in a LARP? what part of Murray's theory does it exemplify? (p. 117)
 
 
