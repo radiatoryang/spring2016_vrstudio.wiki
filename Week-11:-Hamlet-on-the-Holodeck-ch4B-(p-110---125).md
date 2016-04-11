@@ -39,6 +39,7 @@ What Murray means is the realness of it. It can't be real enough that it stops b
 
 
 ### in Neal Stephenson's "The Diamond Age", a "ractor" kills a gross player -- why does Murray say it is a "very professional solution"? (p. 122)
+It is a "diegetic" solution: the player in question was taking away from the fantasy aspect by trying to have sex with the ractor's character, and so she kills him. This act is diegetic in that it is possibly what the ractor's character would do if she was actually real, instead of e.g. banning the player or doing something outside the bounds of the roleplay (Brian)
 
 
 ### how did players have sex in MUDs? what is significant about this as a storytelling strategy? (p. 123-124)
