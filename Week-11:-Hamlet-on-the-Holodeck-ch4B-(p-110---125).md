@@ -1,7 +1,7 @@
 # second half of Chapter 4, pg 110-125, begins with "The Active Creation of Belief"
 
 ### why is "willing suspension of disbelief" a bad phrase, and what does Murray propose instead? (p 110)
-
+The "willing suspension of disbelief" describes the "pleasurable surrender of the mind to an imaginative world" that can occur when a user deeply engages with a narrative material experiencing immersion. Murray rejects this phrase, deeming it inappropriately passive. Murray instead proposes the "active creation of belief", a phrase which she belongs better explains the process. She highlights the notion that immersion requires an intelligent, focusing of attention that cast users more as more active creators than passive consumers. (Christian)
 
 ### what was the telephone in Murray's 1980 interactive video, and why does Murray consider is successful? (p 111)
 
