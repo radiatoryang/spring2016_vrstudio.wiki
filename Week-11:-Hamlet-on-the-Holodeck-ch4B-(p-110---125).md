@@ -13,7 +13,7 @@
 ***
 
 ### what was interesting about a ["woggle"](https://vimeo.com/47883775)? (p 114)
-
+Woggle is basically an oval shape creature with big eyes, created by Carnegie Melon University. User can control the woggle to leap and slide around the platform and interact with other woggles. When the user learns a new technique, other woggle will automatically learn the skill when you interact with them. As an example, when user’s woggle trying to open big mouth to scare away other woggles, they sometimes will run away or roar back. Keng-Kai
 
 ### what was Murray's problem with the Tinkerbell-clapping scene in Peter Pan? what does she propose would've been better? (p. 115)
 
