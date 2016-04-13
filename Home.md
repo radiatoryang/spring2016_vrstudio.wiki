@@ -8,6 +8,21 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 11 homework, due April 18
+
+### READ: ["A Rape in Cyberspace" by Julian Dibbell](http://www.juliandibbell.com/articles/a-rape-in-cyberspace/) (CONTENT WARNING: descriptions of sexual assault + internet harassment)
+* journal wiki link forthcoming
+
+### DEVELOP: show progress on your final project
+
+### ANNOUNCEMENTS:
+- no class on Wednesday (April 20)
+- GUEST SPEAKER WILL PROBABLY BE HERE ON APRIL 27 (WEDS) but we're still working out the details
+
+***
+
+***
+
 # WEEK 10 homework, due April 11
 
 ### code from class this week
