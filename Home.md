@@ -11,7 +11,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 # WEEK 11 homework, due April 18
 
 ### READ: ["A Rape in Cyberspace" by Julian Dibbell](http://www.juliandibbell.com/articles/a-rape-in-cyberspace/) (CONTENT WARNING: descriptions of sexual assault + internet harassment)
-* journal wiki link forthcoming
+* ADD SOME READING NOTES HERE: https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-12:-A-Rape-in-Cyberspace
 
 ### DEVELOP: show progress on your final project
 
