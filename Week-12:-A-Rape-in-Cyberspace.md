@@ -5,15 +5,32 @@
 ***
 ***
 
-### (any number of students can do this) [LambdaMOO](https://en.wikipedia.org/wiki/LambdaMOO) still operates. Log into LambdaMOO and walk around / talk with people for at least 5 minutes, and report back on your experience. [LambdaMOO software](https://robmyers.org/2012/09/13/connecting-to-lambdamoo-from-desktop-and-laptop-computers/) / [LambdaMOO tips and guide](http://www.cc.gatech.edu/classes/cs8113e_99_winter/lambda.html)
+### [LambdaMOO](https://en.wikipedia.org/wiki/LambdaMOO) still operates. Log into LambdaMOO and walk around / talk with people for at least 5 minutes, and report back on your experience. What was it like? [LambdaMOO software](https://robmyers.org/2012/09/13/connecting-to-lambdamoo-from-desktop-and-laptop-computers/) / [LambdaMOO tips and guide](http://www.cc.gatech.edu/classes/cs8113e_99_winter/lambda.html)
 
-(add a report here)
+### what is the "voodoo doll"? how does it work, exactly?
 
-(add a report here)
+### what's the difference between a MUD and a MOO?
 
-(add a report here)
+### Dibbell argues that there is a "lucid illusion of presence" here... how? Would Janet Murray agree?
 
-### why do you think Dibbell writes through the perspective of Dr. Bombay?
+### What was exu's response, in VR and RL?
 
-### what is the "voodoo doll"? how does it work?
+### According to Dibbell, what's so great about internet sex?
 
+### What's "toading"? What's the RL analogue?
+
+### Explain this part of the story: "the question of what to do about Mr. Bungle began to shape itself into a sort of referendum on the political future of the MOO"
+
+### Dibbell classifies several political alignments -- "Parliamentarian legalist", "royalists"/"wizardists", "technolibertarians", "anarchists" -- which attitude dominates the internet today?
+
+### Why does Dibbell say Mr. Bungle is a "psycho"?
+
+### Who is TomTraceback, what did he do, and why?
+
+### What was the "New Direction" in LambdaMOO?
+
+### Who is Dr. Jest?
+
+### What does the Information Age (and/or the internet and VR in general) signify to Dibbell?
+
+### What is the last detail about Mr. Bungle that we learn? What is its significance? (Hint: it's kinda fucked up)
