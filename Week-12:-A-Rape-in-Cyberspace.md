@@ -29,8 +29,6 @@
 
 ### What was the "New Direction" in LambdaMOO?
 
-### Who is Dr. Jest?
-
-### What does the Information Age (and/or the internet and VR in general) signify to Dibbell?
+### What does the Information Age (and/or the internet and VR in general) signify to Dibbell about mind / body?
 
 ### What is the last detail about Mr. Bungle that we learn? What is its significance? (Hint: it's kinda fucked up)
