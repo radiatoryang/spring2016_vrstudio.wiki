@@ -1,7 +1,7 @@
 # WINDOWS USERS: THERE IS A NEW OCULUS 1.3 RUNTIME THAT MIGHT WORK FOR YOU? https://www.oculus.com/en-us/setup/
 
 # VR INSTALLATION FOR WINDOWS
-- if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support
+- if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support (or latest AMD drivers if you have a Radeon GPU)
 - restart computer
 - install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before) https://developer.oculus.com/downloads/
 - restart computer
