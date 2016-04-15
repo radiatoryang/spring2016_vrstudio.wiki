@@ -1,3 +1,5 @@
+# WINDOWS USERS: THERE IS A NEW OCULUS 1.3 RUNTIME THAT MIGHT WORK FOR YOU? https://www.oculus.com/en-us/setup/
+
 # VR INSTALLATION FOR WINDOWS
 - if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support
 - restart computer
