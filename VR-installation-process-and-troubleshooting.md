@@ -33,6 +33,9 @@
 - download the Oculus 0.4.4 Unity integration https://dl.dropboxusercontent.com/u/19887116/ovr_0.4.4_unity.zip, then unzip the .unitypackage
 - open Unity 4.x, make a new project, then import the .unitypackage (Import > Custom Package)
 - in Oculus Config Utility, make sure you use it in DESKTOP EXTENDED MODE and *NOT* "DIRECT MODE"
+- you need to tell Windows to rotate the Rift DK2 display 90 degrees flipped
+- in Unity, you need to undock the Game tab and maximize it in your Rift DK2 desktop area
+- this really isn't a convenient workflow
 
 # MAC OSX TROUBLESHOOTING: 
 
