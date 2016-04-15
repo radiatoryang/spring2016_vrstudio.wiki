@@ -3,12 +3,12 @@
 # VR INSTALLATION FOR WINDOWS
 - if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support (or latest AMD drivers if you have a Radeon GPU)
 - restart computer
-- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before) https://developer.oculus.com/downloads/
+- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before) https://developer.oculus.com/downloads/pc/0.8.0.0-beta/Oculus_Runtime_for_Windows/
 - restart computer
 - proceed to "VR TEST PROCESS" section below to make sure it's working
 
 # VR INSTALLATION FOR MAC OSX
-- download and install Oculus Runtime 0.5 for Mac https://developer.oculus.com/downloads/
+- download and install Oculus Runtime 0.5 for Mac https://developer.oculus.com/downloads/pc/0.5.0.1-beta/Oculus_Runtime_for_OS_X/
 - proceed to "VR TEST PROCESS" section below to make sure it's working at all (it will probably be half broken)
 - go to OSX System Preferences > Display, check "Mirror Display", click "Gather Windows"
 - in the "Rift DK2" window, set it to rotate 90 degrees
