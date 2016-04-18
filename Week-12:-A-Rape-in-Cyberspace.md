@@ -26,7 +26,11 @@ A MOO is a type of MUD, standing for "MUD, Object Oriented." Rather than present
 ### Dibbell classifies several political alignments -- "Parliamentarian legalist", "royalists"/"wizardists", "technolibertarians", "anarchists" -- which attitude dominates the internet today?
 
 ### Why does Dibbell say Mr. Bungle is a "psycho"?
+Mr. Bungle's answer to why he "had done it" makes Dibbell think that he is a pyscho. Mr. Bungle could not see the consequences of his behavior in an virtual environment. He somehow saw his actions as what Dibbel would describe as "some kind of emotional laboratory experiment".<br/ >
 
+As Dibbel pointed out, normally only two kinds of people would have such thinking. This first kind is the newbie to MOO, but Mr. Bungle had clearly stayed long enough to get rid of the title "newbie", thus making him fall into the second category: the sociopath.<br/ >
+
+As far as I am concerned, a "non-psycho" should maintain his or her moral standards even in virtual world. But a psycho would just let out the evil they conceal and suppress in RL. (Yun Li)
 ### Who is TomTraceback, what did he do, and why?
 
 ### What was the "New Direction" in LambdaMOO?
