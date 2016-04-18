@@ -18,6 +18,7 @@ A MOO is a type of MUD, standing for "MUD, Object Oriented." Rather than present
 ### What was exu's response, in VR and RL?
 
 ### According to Dibbell, what's so great about internet sex?
+For Dibbell, two things: one, that often the physical body is about as stimulated as during real "IRL" sex; and two, that the idea of yourself that you carry around in your head is fully engaged. It's also often the first time that a user will learn or be engaged completely with a MUD/MOO and its rules. (Brian)
 
 ### What's "toading"? What's the RL analogue?
 On LambdaMOO toading is basically banning someone's account from the server. The term apparently comes from other MUDs where toading was just the process of deleting someone's identifying features (by turning them into a toad) but for LambdaMOO it was full on deletion. In the story people varyingly treat it as an actual execution and just as a social banishment from a village. (Sam)
