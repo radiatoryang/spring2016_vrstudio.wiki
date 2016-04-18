@@ -39,3 +39,4 @@ As far as I am concerned, a "non-psycho" should maintain his or her moral standa
 ### What does the Information Age (and/or the internet and VR in general) signify to Dibbell about mind / body?
 
 ### What is the last detail about Mr. Bungle that we learn? What is its significance? (Hint: it's kinda fucked up)
+It turned out that Mr. Bungle was not a person but in fact a group of people using one computer. When they were in MUD they acted as a whole but no one speak for him when the crime was discussed. They were doing terrible things but since they were not doing it in "person", for Mr. Bugle the things they did more like game and fun. (Noca)
