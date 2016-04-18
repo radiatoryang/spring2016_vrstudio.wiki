@@ -11,6 +11,7 @@
 Voodoo doll is a subprogram used by Mr. Bungle. In LambdaMOO community, the avatars are user-programmable and may interact automatically with each other and with objects and locations in cyber space. And so the Voodoo doll avatar was programmed to rape and to perform sexual violence in public. Simply put, the program is able to influence other avatar's behavior automatically, just like zombies. (Keng-Kai Chang)
 
 ### what's the difference between a MUD and a MOO?
+A MOO is a type of MUD, standing for "MUD, Object Oriented." Rather than presenting multiple users descriptions of a constructed fantasy dungeon environment, a MOO's aim is to vividly establish a physical space. Participants in a MOO must be attention to strict rules about established spaces and the ability to move between them. MOOs are implemented with object-oriented programming, so they allow users to change and adapt the physical space according to rules rather than only navigating prescribed boundaries. (Christian)
 
 ### Dibbell argues that there is a "lucid illusion of presence" here... how? Would Janet Murray agree?
 
