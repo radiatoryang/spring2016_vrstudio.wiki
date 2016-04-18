@@ -33,6 +33,7 @@ As Dibbel pointed out, normally only two kinds of people would have such thinkin
 
 As far as I am concerned, a "non-psycho" should maintain his or her moral standards even in virtual world. But a psycho would just let out the evil they conceal and suppress in RL. (Yun Li)
 ### Who is TomTraceback, what did he do, and why?
+Tom Traceback was a wizard that didn't necessarily believe in wizard intervention but was moved by the community's condemnation of Mr. Bungle and insistence that he be removed from LambdaMoo. He quietly removes him (toads him) from the community. (missy)
 
 ### What was the "New Direction" in LambdaMOO?
 
