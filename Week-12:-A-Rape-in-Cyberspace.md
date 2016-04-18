@@ -8,7 +8,7 @@
 ### [LambdaMOO](https://en.wikipedia.org/wiki/LambdaMOO) still operates. Log into LambdaMOO and walk around / talk with people for at least 5 minutes, and report back on your experience. What was it like? [LambdaMOO software](https://robmyers.org/2012/09/13/connecting-to-lambdamoo-from-desktop-and-laptop-computers/) / [LambdaMOO tips and guide](http://www.cc.gatech.edu/classes/cs8113e_99_winter/lambda.html)
 
 ### what is the "voodoo doll"? how does it work, exactly?
-Voodoo doll is a subprogram used by Mr. Bungle. In LambdaMOO community, the avatars are user-programmable and may interact automatically with each other and with objects and locations in cyber space. And so the Voodoo doll avatar was programmed to rape and to perform sexual violence in public. (Keng-Kai Chang)
+Voodoo doll is a subprogram used by Mr. Bungle. In LambdaMOO community, the avatars are user-programmable and may interact automatically with each other and with objects and locations in cyber space. And so the Voodoo doll avatar was programmed to rape and to perform sexual violence in public. Simply put, the program is able to influence other avatar's behavior automatically, just like zombies. (Keng-Kai Chang)
 
 ### what's the difference between a MUD and a MOO?
 
