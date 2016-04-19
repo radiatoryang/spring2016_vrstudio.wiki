@@ -37,7 +37,7 @@ As far as I am concerned, a "non-psycho" should maintain his or her moral standa
 Tom Traceback was a wizard that didn't necessarily believe in wizard intervention but was moved by the community's condemnation of Mr. Bungle and insistence that he be removed from LambdaMoo. He quietly removes him (toads him) from the community. (missy)
 
 ### What was the "New Direction" in LambdaMOO?
-The "New Direction" in LambdaMOO is that wizards are not empowered players but pure technicians. They cannot make decisions that would affect social life of MOO like before. Instead, they only can implement community's decisions to the game world by controlling lots of MUDS.   (Bunny)
+The "New Direction" in LambdaMOO is that wizards are not empowered players but pure technicians. They cannot make decisions that would affect social life of MOO like before. Instead, they only can implement community's decisions by controlling lots of MUDs.   (Bunny)
 
 ### What does the Information Age (and/or the internet and VR in general) signify to Dibbell about mind / body?
 
