@@ -12,7 +12,7 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 
 ### READ: Hamlet on the Holodeck, first half of CH 5, p. 126-139 (reading notes wiki link forthcoming)
 
-### DEVELOP: show progress on Monday, playtest on Wednesday
+### DEVELOP: show progress on Monday, playtest on Wednesday; guest speaker probably coming on Wednesday but still waiting for confirmation
 
 ***
 
