@@ -8,6 +8,16 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 12 homework, due April 25
+
+### READ: Hamlet on the Holodeck, ch. 5 (reading notes wiki link forthcoming)
+
+### DEVELOP: show progress on Monday, playtest on Wednesday
+
+***
+
+***
+
 # WEEK 11 homework, due April 18
 
 ### READ: ["A Rape in Cyberspace" by Julian Dibbell](http://www.juliandibbell.com/articles/a-rape-in-cyberspace/) (CONTENT WARNING: descriptions of sexual assault + internet harassment)
