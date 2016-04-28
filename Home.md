@@ -8,6 +8,16 @@ https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process
 ### ADD YOUR EDITS BELOW HERE ==============
 ***
 
+# WEEK 13 homework, due May 2
+
+### READ: Hamlet on the Holodeck, second half of Ch. 5 (pg 140-153): https://github.com/radiatoryang/spring2016_vrstudio/wiki/Week-14:-Hamlet-on-the-Holodeck-ch.-5B-(pg-140-153)
+
+### REMINDER: WE HAVE 2 WEEKS LEFT IN THE CLASS!
+
+### DEVELOP: HAVE A MORE TESTABLE PROTOTYPE NEXT WEEK; BEGIN CUTTING FEATURES AND SCOPING-DOWN
+
+***
+
 # WEEK 12 homework, due April 25
 
 ### READ: Hamlet on the Holodeck, first half of CH 5, p. 126-139 (~~reading notes wiki link forthcoming~~ oops I forgot, ummm we'll figure something out)
