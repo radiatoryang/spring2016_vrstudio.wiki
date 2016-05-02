@@ -15,16 +15,15 @@ Similarly, Murray describes that in the game 'Tetris', objects fall from he top 
 She describes this game as an enactment of the over-tasked lives of Americans in the 90's.
  
 Another example of 'Symbolic Drama' is the board game 'Battleship'. It is based on recreating the act of shooting down the opponents ships during WWI, to calculate the positions of the ships. The players constantly bombard each others ships, and the player that shoots down all the opponents ships emerges as the winner. This can be related to the concept of trying to win a war by using brute-force to cripple the enemy to point where they must surrender. 
- 
- 
-
-
-
 
 (Nilomee)
 
 
 ## wait, what does all this "symbolic drama" stuff have to do with VR, again?
+
+The concept of 'Symbolic Drama' as described by Murray is possibly similar to VR in the basic concept. That we are trying to recreate an impactful experience virtually, re-encat it to communicate an idea. 
+
+Just like we use physical objects to represent assets like money, property, the bank etc in Monopoly that immerses the player in the world or the game, in VR, we try and create a world that symbolizes the Drama of the immersive environment. Maybe? (nilomee) Feel free to add a second answer! 
 
 
 
