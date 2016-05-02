@@ -23,7 +23,9 @@ Another example of 'Symbolic Drama' is the board game 'Battleship'. It is based 
 
 The concept of 'Symbolic Drama' as described by Murray is possibly similar to VR in the basic concept. That we are trying to recreate an impactful experience virtually, re-encat it to communicate an idea. 
 
-Just like we use physical objects to represent assets like money, property, the bank etc in Monopoly that immerses the player in the world or the game, in VR, we try and create a world that symbolizes the Drama of the immersive environment. Maybe? (nilomee) Feel free to add a second answer! 
+Just like we use physical objects to represent assets like money, property, the bank etc in Monopoly that immerses the player in the world or the game, in VR, we try and create a world that symbolizes the Drama of the immersive environment. Maybe? 
+
+(nilomee) Feel free to add a second answer! 
 
 
 
