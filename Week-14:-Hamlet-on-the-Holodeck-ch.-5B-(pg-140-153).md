@@ -37,7 +37,7 @@ Violence offers an easy entryway into immersion. The player has a great sense of
 
 ## what does Murray mean by "constructivist story"? (pg. 148-149)
 
-Murray give an example of a MUD player was bored with slaying dragon, so the player figured out a way to hold party inside the game. He created another way to enjoy MUD, rather than role playing activity that MUD support. The constructivist pleasure is the highest form of narrative agency the medium allows, the ability to build things that display autonomous behavior. (Keng-Kai)
+Murray give an example of a MUD player was bored with slaying dragon, so the player figured out a way to hold party inside the game. He created another way to enjoy MUD, rather than role playing activity that MUD support. People have the desire to construct their own virtual world and hence the constructivist pleasure is the highest form of narrative agency the medium allows, the ability to build things that display autonomous behavior. (Keng-Kai)
 
 ## "Such constructivist stories will probably evolve out of the current MUD environment" (150-151) -- ok, um, what *actually* happened? what game(s) facilitate constructivist behaviors today?
 
