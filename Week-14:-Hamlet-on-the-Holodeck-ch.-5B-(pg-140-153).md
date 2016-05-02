@@ -4,7 +4,7 @@ According to Murray, narrative satisfaction is the joy of paying attention to th
 Thanks for the spoilers Murray, Geeze. - Terry  
 
 ## what does Murray mean by "games are symbolic dramas"? (pg. 142-143)
-
+Murray explains that all games can experienced by the player from the perspective of a personal drama with corresponding elements like plot and conflict. - Christian 
 
 
 ## Murray reads Monopoly and Tetris as "symbolic dramas" (pg. 143-144) -- is she convincing? read another popular board game as a symbolic drama
