@@ -1,6 +1,6 @@
 ## explain this quote: "narrative satisfaction can be directly opposed to game satisfaction" -- according to Murray, what is narrative satisfaction, and what is game satisfaction? (pg 140-141)
 
-According to Murray, narrative satisfaction is the joy of paying attention to the stories as they are told without worrying about interaction. It mainly comes from the complex emotions and subtleties. The game satisfaction comes from the mastery of skills. It involves manipulation. In the case of Myst's two endings, the "losing" ending is "superior" than the "winning" ending in that it is more about win/lose.
+According to Murray, narrative satisfaction is the joy of paying attention to the stories as they are told without worrying about interaction. It mainly comes from the complex emotions and subtleties. The game satisfaction comes from the mastery of skills. It involves manipulation. In the case of Myst's two endings, the "losing" ending is "superior" than the "winning" ending in that it is narratively complex and is more than win/lose.
 Thanks for the spoilers Murray, Geeze. - Terry  
 
 ## what does Murray mean by "games are symbolic dramas"? (pg. 142-143)
