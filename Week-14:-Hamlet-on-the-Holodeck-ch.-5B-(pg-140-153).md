@@ -46,7 +46,7 @@ The constructivist pleasure is the highest form of narrative agency the medium a
 
 ## why does Murray consider a well-run LARP to be "the most successful model for combining player agency with narrative coherence"? (p. 151)
 
-
+Because a well-run LARP allows its players have the constructive freedom to improvise the story and to accomplish their goals, they can make changes with their imagination. Meanwhile it provides clearly drawn characters and good dynamics of challenges and surprises, which allows players to enjoy the story. (Noca)
 
 
 ## what is "procedural authorship"? what is the difference between authorship and agency? (pg. 152-153)
