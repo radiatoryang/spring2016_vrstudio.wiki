@@ -18,7 +18,7 @@ Murray explains that all games can experienced by the player from the perspectiv
 
 ## to Murray, what is the value of violence / conflict in games? (pg. 146-147)
 
-
+Violence offers an easy entryway into immersion. The player has a great sense of agency because smaller clicks of a button can elicit such strong, explosive reactions. At the same time, she believes that violence is human nature and thus we are naturally more inclined to engage in an act of aggression. Still, she points out that the immersion is greater with the aid of an elaborate arcade set up, like the inclusions of guns for a western game or space decor for a space game. How these items allowed her to engage within these worlds vastly affected how immersed she was. However, this means that violence itself is sort of the simplest, most basic way to become immersed, and she points out that other games such as Star Wars and Mortal Kombat offer it through moral decisions and story lines that allow the player to draw comparisons in their own lives. She believes that violence should be substituted for something more complex, that the player should be engaged by creating an atmosphere in which the player may be drawn to the to the story, to illustrate moral decisions and their implications which will affect the player on a grander scale. (Bria)
 
 
 ## what does Murray mean by "constructivist story"? (pg. 148-149)
