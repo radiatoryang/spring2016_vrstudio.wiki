@@ -8,6 +8,19 @@ Murray explains that all games can experienced by the player from the perspectiv
 
 
 ## Murray reads Monopoly and Tetris as "symbolic dramas" (pg. 143-144) -- is she convincing? read another popular board game as a symbolic drama
+
+Murray describes the game 'Monopoly' as an interpretation that is symbolic of Capitalism. It reenacts the highs and lows of a zero-sum economy in which a person gets richer by making neighbors poorer. 
+It reinstates that life is a result of both planning and luck. 
+Similarly, Murray describes that in the game 'Tetris', objects fall from he top of the screen and the player must fit them to form a complete row. Once a row is completed through your hard work and strategy, it is completely swept away from you, and success in this game means keeping up with the flow of the game, just like in real life.
+She describes this game as an enactment of the over-tasked lives of Americans in the 90's.
+ 
+Another example of 'Symbolic Drama' is the board game 'Battleship'. It is based on recreating the act of shooting down the opponents ships during WWI, to calculate the positions of the ships. The players constantly bombard each others ships, and the player that shoots down all the opponents ships emerges as the winner. This can be related to the concept of trying to win a war by using brute-force to cripple the enemy to point where they must surrender. 
+ 
+ 
+
+
+
+
 (Nilomee)
 
 
