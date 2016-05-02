@@ -41,7 +41,7 @@ Murray give an example of a MUD player was bored with slaying dragon, so the pla
 
 ## "Such constructivist stories will probably evolve out of the current MUD environment" (150-151) -- ok, um, what *actually* happened? what game(s) facilitate constructivist behaviors today?
 
-
+It seems like Janet Murray had some sort of virtual pet game, wherein she would stroke her virtual dog with a hand icon and it would react happily like a real dog would. I think the constructivism here is in how she's interpreting her own actions. She's using her imagination to interpret the hand icon and the animal's reaction to the hand icon's gestures as a scene wherein a real dog is being pet by her. She argues that since MUDS can allow for such a wide variety of expressions, they easily lend themselves to meaning making. LARPs and more traditional RPGs and MMOs I think are the strongest examples of constructivist play. Apples to Apples/Cards against humanity is another strong example. (Sam)
 
 
 ## why does Murray consider a well-run LARP to be "the most successful model for combining player agency with narrative coherence"? (p. 151)
