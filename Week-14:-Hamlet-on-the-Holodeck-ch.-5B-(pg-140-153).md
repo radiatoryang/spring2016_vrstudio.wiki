@@ -50,3 +50,4 @@ Because a well-run LARP allows its players have the constructive freedom to impr
 
 
 ## what is "procedural authorship"? what is the difference between authorship and agency? (pg. 152-153)
+Procedural authorship is "writing the rules that create the text as well as the text", e.g. creating the environment that makes interacting with the story possible. The difference with agency is that a player may very well be able to create their own story in such a text, but they're essentially bound by rules. Authors are the ones who create those rules, thus making agency within that environment possible (Brian)
