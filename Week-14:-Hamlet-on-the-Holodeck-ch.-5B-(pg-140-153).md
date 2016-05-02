@@ -37,7 +37,7 @@ Violence offers an easy entryway into immersion. The player has a great sense of
 
 ## what does Murray mean by "constructivist story"? (pg. 148-149)
 
-
+The constructivist pleasure is the highest form of narrative agency the medium allows, the ability to build things that display autonomous behavior. (Keng-Kai)
 
 ## "Such constructivist stories will probably evolve out of the current MUD environment" (150-151) -- ok, um, what *actually* happened? what game(s) facilitate constructivist behaviors today?
 
