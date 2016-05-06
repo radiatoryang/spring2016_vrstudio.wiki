@@ -5,15 +5,16 @@
 https://github.com/radiatoryang/spring2016_vrstudio/wiki/VR-installation-process-and-troubleshooting
 
 ***
-### ADD YOUR EDITS BELOW HERE ==============
 ***
 
 # FINAL PROJECT DELIVERABLE DUE 5/16, submit via Slack message
 - make a standalone build (Windows if you are on Windows, OSX if you are on OSX, APK if you are on Android, etc) -- put it all in a .ZIP file
 - write 2 short paragraphs: (1) description of your thing, (2) your process (e.g. "first I prototyped the eyeball, but playtesters said it made them sick, so then I changed the eyeball to go slower...")
 - record a video of your VR game (use OBS; make sure you have both a webcam view of user wearing VR + in-VR view)... it is also recommended that you TALK A LITTLE in the video
+- tell me if you want written feedback on your project; if you say nothing, I will assume "no"
 
 
+***
 ***
 
 # WEEK 13 homework, due May 2
