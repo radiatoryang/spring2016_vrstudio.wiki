@@ -1,4 +1,9 @@
-# WINDOWS USERS: THERE IS A NEW OCULUS 1.3 RUNTIME THAT MIGHT WORK FOR YOU? https://www.oculus.com/en-us/setup/
+## THIS IS ONLY IF YOU WANT TO USE AN OCULUS DK2
+- like ~70% of Windows laptops can use this (it's impossible to predict which ones)
+- ~100% of OSX laptops can use this
+- this info is a year old, it may or may not work anymore
+
+***
 
 # VR INSTALLATION FOR WINDOWS
 - if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support (or latest AMD drivers if you have a Radeon GPU)
